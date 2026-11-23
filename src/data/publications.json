@@ -925,6 +925,10 @@
         {
           "html": "<font face=\"Arial\">Y. Zhou, D. Jin, J. Wei, D. He, Z. Yu, and <strong>W. Zhang</strong>, <a href=\"https://www.ijcai.org/proceedings/2024/289\">Generalized taxonomy-guided graph neural networks</a>, <u><i>Proc 33-rd Intern. Joint Conf. on AI</i></u> (IJCAI-24).</font>",
           "text": "Y. Zhou, D. Jin, J. Wei, D. He, Z. Yu, and W. Zhang, Generalized taxonomy-guided graph neural networks, Proc 33-rd Intern. Joint Conf. on AI (IJCAI-24)."
+        },
+        {
+          "html": "<font face=\"Arial\"><strong>Q. Zhao</strong>, <strong>C. Zhang</strong>, <strong>W. Zhang</strong>, <a href=\"https://arxiv.org/abs/2409.15697\">dnaGrinder: a lightweight and high-capacity genomic foundation model</a>, <u><i>arXiv</i></u>, 2024, arXiv:2409.15697.</font>",
+          "text": "Q. Zhao, C. Zhang, W. Zhang, dnaGrinder: a lightweight and high-capacity genomic foundation model, arXiv, 2024, arXiv:2409.15697."
         }
       ]
     },
@@ -948,8 +952,8 @@
           "text": "H. Guo, Y. Xiao, S. Dong, J. Yang, P. Zhao, T. Zhao, A. Cai, L. Tang, J. Liu, H. Wang, R. Hua, R. Liu, Y. Wei, D. Sun, Z. Liu, M. Xia, Y. He, Y. Wu, T. Si, F. Womer, F. Xu, Y. Tang, J. Wang, W. Zhang, X. Zhang & F. Wang, Bridging animal models and humans: neuroimaging as intermediate phenotypes linking genetic or stress factors to anhedonia, BMC medicine, 23(1):38, 2025."
         },
         {
-          "html": "<font face=\"Arial\"><strong>Q. Zhao</strong>, <strong>C. Zhang</strong>, <strong>W. Zhang</strong>, <a href=\"https://arxiv.org/abs/2409.15697\">dnaGrinder: a lightweight and high-capacity genomic foundation model</a>, <u><i>arXiv</i></u>, 2024, arXiv:2409.15697.</font>",
-          "text": "Q. Zhao, C. Zhang, W. Zhang, dnaGrinder: a lightweight and high-capacity genomic foundation model, arXiv, 2024, arXiv:2409.15697."
+          "html": "<font face=\"Arial\"><strong>F. Zhang</strong> and <strong>W. Zhang</strong>, <a href=\"https://arxiv.org/abs/2512.05573\">Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure</a>, <u><i>arXiv</i></u>, 2025, arXiv:2512.05573.</font>",
+          "text": "F. Zhang and W. Zhang, Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure, arXiv, 2025, arXiv:2512.05573."
         }
       ]
     },
@@ -997,10 +1001,6 @@
           "text": "J. Zhao, Y. Wang, Y. Li, D. He, D.Jin, Z. Feng and W. Zhang, Towards Graph Foundation Model: Node Feature Transfer Invariant Modeling on General Graphs, Proc. 35th Intern. World Wide Web Conf. (WWW-26), 2026. (CCF-A, oral presentation)"
         },
         {
-          "html": "<font face=\"Arial\"><strong>F. Zhang</strong> and <strong>W. Zhang</strong>, <a href=\"https://arxiv.org/abs/2512.05573\">Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure</a>, <u><i>arXiv</i></u>, 2025, arXiv:2512.05573.</font>",
-          "text": "F. Zhang and W. Zhang, Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure, arXiv, 2025, arXiv:2512.05573."
-        },
-        {
           "html": "<font face=\"Arial\"><strong>K. Li</strong>, <strong>W. Wang</strong>, <strong>A. E. Negesso</strong>, <strong>J. Deng</strong>, <strong>H. Qin</strong>, <strong>J. Jiang</strong>, <strong>K. Ma</strong>, <strong>J. Zhang</strong>, P. Wei, D. Li, F. Kong, C. Cho, <strong>S. Qiu</strong>, and <strong>W. Zhang</strong>, <a href=\"https://www.biorxiv.org/content/10.64898/2026.07.23.740256v1\">Noncanonical Circular RNAs and Potential Functions</a>, <u><i>bioRxiv</i></u>, 2026, DOI: 10.64898/2026.07.23.740256.</font>",
           "text": "K. Li, W. Wang, A. E. Negesso, J. Deng, H. Qin, J. Jiang, K. Ma, J. Zhang, P. Wei, D. Li, F. Kong, C. Cho, S. Qiu, and W. Zhang, Noncanonical Circular RNAs and Potential Functions, bioRxiv, 2026, DOI: 10.64898/2026.07.23.740256."
         },
@@ -1015,5 +1015,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-11-07T08:36:04.276Z"
+  "lastUpdated": "2026-11-23T02:26:40.328Z"
 }
