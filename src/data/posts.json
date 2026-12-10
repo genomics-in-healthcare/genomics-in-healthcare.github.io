@@ -1,4 +1,28 @@
 [
+    {
+    "filename": "2026-12-09-ijms-paper.md",
+    "date": "2026-12-09",
+    "title": "New paper published in International Journal of Molecular Sciences",
+    "link_title": "New paper published in International Journal of Molecular Sciences",
+    "published": true,
+    "layout": "post",
+    "group": "news",
+    "content": "Weixiong has a new paper published in International Journal of Molecular Sciences:\n\nJiang J, Li K, Sun C, Zhang J, Qiu S, Zhang W. (2026). [*Transcriptome-Wide Circular RNA Involvement in Periodic Regulation of the Cell Cycle*](https://www.mdpi.com/1422-0067/27/24/11161). International Journal of Molecular Sciences, 27(24), 11161. doi:10.3390/ijms272411161.",
+    "author": "",
+    "tags": []
+  },
+  {
+    "filename": "2026-12-01-aaai-2027-paper.md",
+    "date": "2026-12-01",
+    "title": "New paper accepted to AAAI-2027",
+    "link_title": "New paper accepted to AAAI-2027",
+    "published": true,
+    "layout": "post",
+    "group": "news",
+    "content": "Weixiong's new paper *TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs* has been accepted to AAAI-2027.",
+    "author": "",
+    "tags": []
+  },
   {
     "filename": "2026-11-06-tkde-paper.md",
     "date": "2026-11-06",

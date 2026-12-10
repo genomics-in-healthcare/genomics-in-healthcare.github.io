@@ -4,7 +4,20 @@ import { publicationsData } from '../data/publications'
 import './Publications.css'
 
 const SHOW_BOOKS = false
-const MIN_PUBLICATION_YEAR = 2022
+
+const displayByYear: typeof publicationsData.byYear = {}
+
+Object.keys(publicationsData.byYear)
+  .sort((a, b) => Number(b) - Number(a))
+  .forEach((year) => {
+    const group = Number(year) <= 2021 ? '2021' : year
+    if (!displayByYear[group]) {
+      displayByYear[group] = { year: group, items: [] }
+    }
+    displayByYear[group].items.push(
+      ...publicationsData.byYear[year].items
+    )
+  })
 
 const Publications: FC = () => {
   return (
@@ -31,11 +44,10 @@ const Publications: FC = () => {
           {/* Publications by Year */}
           {/* {Object.keys(publicationsData.byYear)
             .sort((a, b) => parseInt(b) - parseInt(a)) */}
-          {Object.keys(publicationsData.byYear)
-            .filter((year) => parseInt(year) >= MIN_PUBLICATION_YEAR)
+          {Object.keys(displayByYear)
             .sort((a, b) => parseInt(b) - parseInt(a))
             .map((year) => {
-              const yearData = publicationsData.byYear[year];
+              const yearData = displayByYear[year];
               if (yearData.items.length === 0) return null;
 
               return (
@@ -43,7 +55,7 @@ const Publications: FC = () => {
                   <p>
                     <font face="Arial">
                       <b>
-                        {year}
+                        {year === '2021' ? '2021 and previous' : year}
                         <a name={year}></a>
                       </b>
                     </font>
