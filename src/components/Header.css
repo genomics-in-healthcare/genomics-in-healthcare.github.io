@@ -201,7 +201,7 @@ body.home .md-app-bar .md-button--active,
   border: none;
   cursor: pointer;
   padding: 8px 16px;
-  font-family: inherit;
+  font-family: var(--site-font);
   font-size: inherit;
   display: inline-flex;
   align-items: center;
@@ -221,26 +221,38 @@ body.home .md-app-bar .md-button--active,
 /* Navigation Drawer */
 .md-navigation-drawer {
   position: fixed;
-  top: 0;
-  left: 0;
-  /* 改为整页宽度，模拟 Jekyll 移动端整页导航 */
-  width: 100%;
-  height: 100vh;
-  background-color: #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  /* 从上侧向下滑入 */
-  transform: translateY(-100%);
-  transition: transform 0.3s ease-in-out;
+  top: 64px;
+  right: 20px;
+  width: 260px;
+  max-width: calc(100vw - 40px);
+  max-height: calc(100dvh - 80px);
+  background-color: #f8f9fa;
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(200, 200, 200, 0.3) 1px, transparent 1px),
+    radial-gradient(circle at 40px 40px, rgba(200, 200, 200, 0.3) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: transform 0.15s ease, opacity 0.15s ease, visibility 0.15s ease;
   z-index: 1100;
   overflow-y: auto;
 }
 
 .md-navigation-drawer.open {
   transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .md-navigation-drawer__header {
-  padding: 16px;
+  padding: 6px 12px 6px 20px;
   border-bottom: 1px solid #e2e8f0;
 }
 
@@ -250,39 +262,40 @@ body.home .md-app-bar .md-button--active,
 
 .md-navigation-drawer__item {
   display: block;
-  padding: 12px 24px;
-  color: #1a1c1e;
+  font-family: var(--site-font);
+  font-size: 16px;
+  font-weight: 400;
+  padding: 10px 20px;
+  color: #334155;
   text-decoration: none;
-  transition: background-color 0.15s ease;
+  transition: color 0.15s ease;
   background-color: transparent !important;
   border: none !important;
   box-shadow: none !important;
 }
 
-.md-navigation-drawer__item:hover,
-.md-navigation-drawer__item:focus {
-  background-color: rgba(0, 0, 0, 0.04) !important;
-  color: #1a1c1e !important;
-}
-
 .md-navigation-drawer__item.active {
   background-color: transparent !important;
-  color: #1a1c1e !important;
-  font-weight: 500 !important;
+  color: #b08b57;
+}
+
+.md-navigation-drawer__item:hover,
+.md-navigation-drawer__item:focus-visible {
+  color: #f25f7a;
 }
 
 /* Backdrop */
 .md-backdrop {
   position: fixed;
-  top: 0;
+  top: 64px;
   left: 0;
   right: 0;
   bottom: 0;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: transparent;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
-  z-index: 1050;
+  z-index: 990;
 }
 
 .md-backdrop.open {

@@ -86,7 +86,7 @@
 .email-text {
   display: inline-block;
   color: #6b7280;
-  font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+  font-family: var(--site-font);
   font-size: 13px;
 }
 

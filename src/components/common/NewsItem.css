@@ -2,26 +2,197 @@
   display: flex;
   align-items: flex-start;
   gap: 16px;
-  margin-bottom: 4px;
-  padding: 6px 12px;
+  margin-bottom: 14px;
+  padding: 0;
+  font-family: var(--site-font);
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0;
+  --news-paper-title-pink: #f25f7a;
 }
 
 .news-item__date {
   flex-shrink: 0;
-  min-width: 70px;
-  font-size: 0.875rem;
-  color: #64748b;
+  width: 100px;
+  white-space: nowrap;
+  font-size: 13px;
+  line-height: 28px;
+  color: #b08b57;
   font-weight: 500;
 }
 
 .news-item__content {
   flex: 1;
+  font-family: var(--site-font);
+  min-width: 0;
   color: #334155;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 28px;
+  overflow-wrap: anywhere;
 }
 
 .news-item__content p {
-  margin: 0 0 12px 0;
+  margin: 0 0 6px;
+  font-family: var(--site-font);
+}
+
+.news-item__content a {
+  font-family: var(--site-font);
+}
+
+.news-item__funding-amount {
+  color: var(--site-link-red);
+}
+
+.news-item__accent {
+  color: #000000;
+  font-weight: 700;
+}
+
+.news-item__content a[href="https://www.mdpi.com/1422-0067/27/24/11161"],
+.news-item__content a[href="https://proceedings.mlr.press/v202/he23c.html"],
+.news-item__content a[href="https://ieeexplore.ieee.org/abstract/document/9511798/"],
+.news-item__content a[href="https://www.cell.com/iscience/fulltext/S2589-0042(23)01373-1"],
+.news-item__content a[href="https://ieeexplore.ieee.org/document/9724614/"],
+.news-item__content a[href="https://pubmed.ncbi.nlm.nih.gov/37992593/"],
+.news-item__content a[href="https://link.springer.com/article/10.1186/s13062-023-00410-9"],
+.news-item__content a[href="https://arxiv.org/abs/2409.15697"],
+.news-item__content a[href="https://ijcai.org/proceedings/2024/289"],
+.news-item__content a[href="https://www.semanticscholar.org/paper/Adaptive-Control-of-Dynamic-Networks-Pan-Zhang/4d2ec9edf87351a67418970a62d1ed8f44bc5826"],
+.news-item__content a[href="https://dl.acm.org/doi/10.1145/3706115"],
+.news-item__content a[href="https://apacprecisiononcology.com/"],
+.news-item__content a[href="https://doi.org/10.64898/2026.03.04.709677"],
+.news-item__content a[href="https://doi.org/10.64898/2026.01.26.701909"],
+.news-item__content a[href="https://doi.org/10.64898/2026.01.26.701905"],
+.news-item__content a[href="https://ojs.aaai.org/index.php/AAAI/article/view/39718"],
+.news-item__content a[href="https://activitym.hbhvip.com/#/pages/v1/detail/personal_page?id=597&meeting_id=864644911&lang=zh"],
+.news-item__content a[href="https://pubs.acs.org/doi/10.1021/acs.est.5c12915"],
+.news-item__content a[href="https://www.mdpi.com/2673-4087/7/4/81"],
+.news-item__content a[href="https://pubs.acs.org/doi/10.1021/acs.est.6c05482"],
+.news-item__content a[href="https://www.biorxiv.org/content/10.64898/2026.07.23.740256v1"],
+.news-item__content a[href="https://arxiv.org/abs/2612.16821"],
+.news-item__content a[href="https://ieeexplore.ieee.org/document/11793244"],
+.news-item__content a[href="https://arxiv.org/abs/2512.05573"] {
+  font-size: 14px;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.news-item[data-filename="2026-05-28-news.md"] li > em,
+.news-item[data-filename="2026-05-28-news.md"] li a {
+  font-size: 14px;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.news-item[data-filename="2026-05-28-news.md"] li a:hover,
+.news-item[data-filename="2026-05-28-news.md"] li a:focus-visible {
+  color: var(--news-paper-title-pink);
+}
+
+.news-item__content a[href="https://www.mdpi.com/1422-0067/27/24/11161"]:hover,
+.news-item__content a[href="https://proceedings.mlr.press/v202/he23c.html"]:hover,
+.news-item__content a[href="https://ieeexplore.ieee.org/abstract/document/9511798/"]:hover,
+.news-item__content a[href="https://www.cell.com/iscience/fulltext/S2589-0042(23)01373-1"]:hover,
+.news-item__content a[href="https://ieeexplore.ieee.org/document/9724614/"]:hover,
+.news-item__content a[href="https://pubmed.ncbi.nlm.nih.gov/37992593/"]:hover,
+.news-item__content a[href="https://link.springer.com/article/10.1186/s13062-023-00410-9"]:hover,
+.news-item__content a[href="https://arxiv.org/abs/2409.15697"]:hover,
+.news-item__content a[href="https://ijcai.org/proceedings/2024/289"]:hover,
+.news-item__content a[href="https://www.semanticscholar.org/paper/Adaptive-Control-of-Dynamic-Networks-Pan-Zhang/4d2ec9edf87351a67418970a62d1ed8f44bc5826"]:hover,
+.news-item__content a[href="https://dl.acm.org/doi/10.1145/3706115"]:hover,
+.news-item__content a[href="https://apacprecisiononcology.com/"]:hover,
+.news-item__content a[href="https://doi.org/10.64898/2026.03.04.709677"]:hover,
+.news-item__content a[href="https://doi.org/10.64898/2026.01.26.701909"]:hover,
+.news-item__content a[href="https://doi.org/10.64898/2026.01.26.701905"]:hover,
+.news-item__content a[href="https://ojs.aaai.org/index.php/AAAI/article/view/39718"]:hover,
+.news-item__content a[href="https://activitym.hbhvip.com/#/pages/v1/detail/personal_page?id=597&meeting_id=864644911&lang=zh"]:hover,
+.news-item__content a[href="https://pubs.acs.org/doi/10.1021/acs.est.5c12915"]:hover,
+.news-item__content a[href="https://www.mdpi.com/2673-4087/7/4/81"]:hover,
+.news-item__content a[href="https://pubs.acs.org/doi/10.1021/acs.est.6c05482"]:hover,
+.news-item__content a[href="https://www.biorxiv.org/content/10.64898/2026.07.23.740256v1"]:hover,
+.news-item__content a[href="https://arxiv.org/abs/2612.16821"]:hover,
+.news-item__content a[href="https://ieeexplore.ieee.org/document/11793244"]:hover,
+.news-item__content a[href="https://arxiv.org/abs/2512.05573"]:hover,
+.news-item__content a[href="https://www.mdpi.com/1422-0067/27/24/11161"]:focus-visible,
+.news-item__content a[href="https://proceedings.mlr.press/v202/he23c.html"]:focus-visible,
+.news-item__content a[href="https://ieeexplore.ieee.org/abstract/document/9511798/"]:focus-visible,
+.news-item__content a[href="https://www.cell.com/iscience/fulltext/S2589-0042(23)01373-1"]:focus-visible,
+.news-item__content a[href="https://ieeexplore.ieee.org/document/9724614/"]:focus-visible,
+.news-item__content a[href="https://pubmed.ncbi.nlm.nih.gov/37992593/"]:focus-visible,
+.news-item__content a[href="https://link.springer.com/article/10.1186/s13062-023-00410-9"]:focus-visible,
+.news-item__content a[href="https://arxiv.org/abs/2409.15697"]:focus-visible,
+.news-item__content a[href="https://ijcai.org/proceedings/2024/289"]:focus-visible,
+.news-item__content a[href="https://www.semanticscholar.org/paper/Adaptive-Control-of-Dynamic-Networks-Pan-Zhang/4d2ec9edf87351a67418970a62d1ed8f44bc5826"]:focus-visible,
+.news-item__content a[href="https://dl.acm.org/doi/10.1145/3706115"]:focus-visible,
+.news-item__content a[href="https://apacprecisiononcology.com/"]:focus-visible,
+.news-item__content a[href="https://doi.org/10.64898/2026.03.04.709677"]:focus-visible,
+.news-item__content a[href="https://doi.org/10.64898/2026.01.26.701909"]:focus-visible,
+.news-item__content a[href="https://doi.org/10.64898/2026.01.26.701905"]:focus-visible,
+.news-item__content a[href="https://ojs.aaai.org/index.php/AAAI/article/view/39718"]:focus-visible,
+.news-item__content a[href="https://activitym.hbhvip.com/#/pages/v1/detail/personal_page?id=597&meeting_id=864644911&lang=zh"]:focus-visible,
+.news-item__content a[href="https://pubs.acs.org/doi/10.1021/acs.est.5c12915"]:focus-visible,
+.news-item__content a[href="https://www.mdpi.com/2673-4087/7/4/81"]:focus-visible,
+.news-item__content a[href="https://pubs.acs.org/doi/10.1021/acs.est.6c05482"]:focus-visible,
+.news-item__content a[href="https://www.biorxiv.org/content/10.64898/2026.07.23.740256v1"]:focus-visible,
+.news-item__content a[href="https://arxiv.org/abs/2612.16821"]:focus-visible,
+.news-item__content a[href="https://ieeexplore.ieee.org/document/11793244"]:focus-visible,
+.news-item__content a[href="https://arxiv.org/abs/2512.05573"]:focus-visible {
+  color: var(--news-paper-title-pink);
+}
+
+.news-item__content .news-item__citation {
+  font-size: 14px;
+  line-height: 28px;
+  color: #64748b;
+}
+
+.news-item__content a[href="https://ngdc.cncb.ac.cn/conference/bdf2025"],
+.news-item__content a[href="https://www.polyu.edu.hk/publications/excelximpact/en/issue/202516/cover-story/cracking-the-code-of-complex-diseases"] {
+  color: #000000;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.news-item__content a[href="https://ngdc.cncb.ac.cn/conference/bdf2025"]:hover,
+.news-item__content a[href="https://ngdc.cncb.ac.cn/conference/bdf2025"]:focus-visible,
+.news-item__content a[href="https://www.polyu.edu.hk/publications/excelximpact/en/issue/202516/cover-story/cracking-the-code-of-complex-diseases"]:hover,
+.news-item__content a[href="https://www.polyu.edu.hk/publications/excelximpact/en/issue/202516/cover-story/cracking-the-code-of-complex-diseases"]:focus-visible {
+  color: var(--news-paper-title-pink);
+}
+
+.news-item__citation a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.news-item__content a[href="https://www.polyu.edu.hk/hti/news-and-events/news/2023/most_cited-scientists/"] {
+  color: inherit;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.news-item__content a[href="https://www.polyu.edu.hk/hti/news-and-events/news/2023/most_cited-scientists/"]:hover,
+.news-item__content a[href="https://www.polyu.edu.hk/hti/news-and-events/news/2023/most_cited-scientists/"]:focus-visible {
+  color: var(--news-paper-title-pink);
+}
+
+.news-item__content ul,
+.news-item__content ol {
+  padding-left: 20px;
+}
+
+.news-item:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .news-item {
+    gap: 12px;
+  }
 }
 
 .news-item__content p:last-child {

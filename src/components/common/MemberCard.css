@@ -5,6 +5,14 @@
   margin-bottom: 24px;
 }
 
+.member-card--summary {
+  align-items: center;
+}
+
+.member-card--summary .member-card__name {
+  margin-bottom: 0;
+}
+
 .member-card__photo-wrapper {
   flex-shrink: 0;
 }
@@ -131,6 +139,16 @@
   margin: 0 0 8px 0;
 }
 
+.member-card:not(.member-card--pi) .member-card__description {
+  text-align: justify;
+  text-align-last: left;
+  overflow-wrap: anywhere;
+}
+
+.member-card__info {
+  width: 100%;
+}
+
 .member-card__description p:last-child {
   margin-bottom: 0;
 }
@@ -146,6 +164,13 @@
 
 .member-card__description a:visited {
   color: #1a73e8;
+}
+
+.member-card--pi .member-card__info a,
+.member-card--pi .member-card__info a:visited,
+.member-card--pi .member-card__info a:hover,
+.member-card--pi .member-card__info a:focus-visible {
+  color: var(--site-link-red);
 }
 
 @media (max-width: 768px) {

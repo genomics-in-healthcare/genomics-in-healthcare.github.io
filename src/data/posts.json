@@ -7,19 +7,19 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong has a new paper published in International Journal of Molecular Sciences:\n\nJiang J, Li K, Sun C, Zhang J, Qiu S, Zhang W. (2026). [*Transcriptome-Wide Circular RNA Involvement in Periodic Regulation of the Cell Cycle*](https://www.mdpi.com/1422-0067/27/24/11161). International Journal of Molecular Sciences, 27(24), 11161. doi:10.3390/ijms272411161.",
+    "content": "A new paper from our group on circular RNA, [*Transcriptome-Wide Circular RNA Involvement in Periodic Regulation of the Cell Cycle*](https://www.mdpi.com/1422-0067/27/24/11161), has been published in International Journal of Molecular Sciences.",
     "author": "",
     "tags": []
   },
   {
     "filename": "2026-12-01-aaai-2027-paper.md",
     "date": "2026-12-01",
-    "title": "New paper accepted to AAAI-2027",
-    "link_title": "New paper accepted to AAAI-2027",
+    "title": "New paper accepted to [AAAI 2027]",
+    "link_title": "New paper accepted to [AAAI 2027]",
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong's new paper *TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs* has been accepted to AAAI-2027.",
+    "content": "Weixiong's paper, [*TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs*](https://arxiv.org/abs/2612.16821), has been accepted to [AAAI 2027].",
     "author": "",
     "tags": []
   },
@@ -31,7 +31,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong's new paper, *Towards Deeper and Scalable Graph Foundation Models: Hierarchical Expert-Adaptive Layer-wise Assignment*, has been accepted as a regular paper in an upcoming issue of IEEE Transactions on Knowledge and Data Engineering (TKDE).",
+    "content": "Weixiong's paper, [*Towards Deeper and Scalable Graph Foundation Models: Hierarchical Expert-Adaptive Layer-wise Assignment*](https://ieeexplore.ieee.org/document/11793244), has been accepted as a regular paper in IEEE Transactions on Knowledge and Data Engineering (TKDE).",
     "author": "",
     "tags": []
   },
@@ -43,7 +43,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "A new manuscript by Fei ZHANG has been posted on arXiv:\n\nZhang F, Zhang W. (2025). [*Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure*](https://arxiv.org/abs/2512.05573). arXiv preprint. doi:10.48550/arXiv.2512.05573.",
+    "content": "A new manuscript by Fei ZHANG, [*Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure*](https://arxiv.org/abs/2512.05573), is now available on arXiv.",
     "author": "",
     "tags": []
   },
@@ -79,7 +79,7 @@
   "published": true,
   "layout": "post",
   "group": "news",
-  "content": "Congratulations to Yan ZHU on receiving the **HTI Research Postgraduate Outstanding Publication Award 2026** - Second Prize for the publication *A Transformer-Based Deep Learning Approach to Predicting Air Organic Pollutant-Human Protein Interactions*.",
+  "content": "Congratulations to Yan ZHU on receiving the **HTI Research Postgraduate Outstanding Publication Award 2026 - Second Prize** for the publication [*A Transformer-Based Deep Learning Approach to Predicting Air Organic Pollutant-Human Protein Interactions*](https://pubs.acs.org/doi/10.1021/acs.est.5c12915).",
   "author": "",
   "tags": []
   },
@@ -91,7 +91,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "A new paper on PM2.5-induced transcriptomic perturbation has been published in Environmental Science & Technology:\n\nWang S, Li X, Han Y, Qiu S, Zhu Y, Yu J, Li C, Liu X, Zhang W, Qu G, Wang L, Ho K F, Kelly F J, Wong C K C, Rudich Y, Zimmermann R, Jin L N. (2026). [*Attribution of PM2.5-Induced Transcriptomic Perturbation to Toxic Components*](https://pubs.acs.org/doi/10.1021/acs.est.6c05482). Environmental Science & Technology. doi:10.1021/acs.est.6c05482.",
+    "content": "A new paper on PM2.5-induced transcriptomic perturbation, [*Attribution of PM2.5-Induced Transcriptomic Perturbation to Toxic Components*](https://pubs.acs.org/doi/10.1021/acs.est.6c05482), has been published in Environmental Science & Technology.",
     "author": "",
     "tags": []
   },
@@ -103,7 +103,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "A new manuscript on noncanonical circular RNAs and potential functions has been posted on bioRxiv:\n\nLi K, Wang W, Negesso A E, Deng J, Qin H, Jiang J, Ma K, Zhang J, Wei P, Li D, Kong F-M S, Cho W C, Qiu S, Zhang W. (2026). *Noncanonical Circular RNAs and Potential Functions*. bioRxiv preprint. doi:10.64898/2026.07.23.740256.",
+    "content": "A new manuscript from our group, [*Noncanonical Circular RNAs and Potential Functions*](https://www.biorxiv.org/content/10.64898/2026.07.23.740256v1), is now available on bioRxiv.",
     "author": "",
     "tags": []
   },
@@ -115,7 +115,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Yue TU's work *Multimodal Behavior Scoring Quantifies Depression-like Severity Across Chronic Stress Models and Identifies Stress-Resilient Mice* has been published on NeuroSci.",
+    "content": "Yue TU's work [*Multimodal Behavior Scoring Quantifies Depression-like Severity Across Chronic Stress Models and Identifies Stress-Resilient Mice*](https://www.mdpi.com/2673-4087/7/4/81) has been published in NeuroSci.",
     "author": "",
     "tags": []
   },
@@ -127,7 +127,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong will give a talk on *Circular RNA Identification Using a Genomic Language Model with a Small Number of Authenticated Examples* at [The 4th Conference on Medical Genomics and Bioinformatics](https://activitym.hbhvip.com/#/pages/v1/detail/personal_page?id=597&meeting_id=864644911&lang=zh) on June 27, 2026",
+    "content": "Weixiong will give a talk on [*Circular RNA Identification Using a Genomic Language Model with a Small Number of Authenticated Examples*](https://activitym.hbhvip.com/#/pages/v1/detail/personal_page?id=597&meeting_id=864644911&lang=zh) at **The 4th Conference on Medical Genomics and Bioinformatics** on June 27, 2026.",
     "author": "",
     "tags": []
   },
@@ -139,7 +139,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Seven papers from our group have been accepted by international conferences in 2026, including ICIBM, AAAI, IJCAI, KDD, and WWW.\n\n- [ICIBM 2026] Ma K., Wang W., Li K., Zhang F., Qiu S., Zhang W. Comprehensive Benchmarking of Long-read Fusion-detection Methods Leads to Improved Fusion Discovery. (Accepted for Oral Presentation and considered for publication in Briefings in Bioinformatics)\n- [AAAI 2026] Shan L., Zhao J., He D., Huang Y., Feng Z., Zhang W. MUG: Meta-Path-Aware Universal Heterogeneous Graph Pre-Training.\n- [IJCAI 2026] Wang Z., He D., Yu Z., Khysru K., Zhang W. DNFormer: Differential Attention for Graph Transformers.\n- [IJCAI 2026] Li P., Huang Y., He D., Jin D., Zhang W. CHoE: Cross-Domain Heterogeneous Graph Prompt Learning via Structure-Conditioned Experts.\n- [KDD 2026] Liang C., Huang Y., He D., Li P., Li Y., Jin D., Zhang W. Unified Multi-Domain Graph Pre-training for Homogeneous and Heterogeneous Graphs via Domain-Specific Expert Encoding.\n- [WWW 2026] Shan L., Zhao J., He D., Liu S., Cui J., Zhang W. LEDA: Latent Semantic Distribution Alignment for Multi-domain Graph Pre-training. (CCF-A, oral presentation)\n- [WWW 2026] Zhao J., Wang Y., Li Y., He D., Jin D., Feng Z., Zhang W. Towards Graph Foundation Model: Node Feature Transfer Invariant Modeling on General Graphs. (CCF-A, oral presentation)\n",
+    "content": "Seven papers from our group have been accepted by international conferences in 2026, including ICIBM, AAAI, IJCAI, KDD, and WWW.\n\n- [ICIBM 2026] *Comprehensive Benchmarking of Long-read Fusion-detection Methods Leads to Improved Fusion Discovery*. (Accepted for Oral Presentation and considered for publication in Briefings in Bioinformatics)\n- [AAAI 2026] [*MUG: Meta-Path-Aware Universal Heterogeneous Graph Pre-Training*](https://ojs.aaai.org/index.php/AAAI/article/view/39718).\n- [IJCAI 2026] [*DNFormer: Differential Attention for Graph Transformers*](https://ijcai.org/proceedings/2026/344).\n- [IJCAI 2026] [*CHoE: Cross-Domain Heterogeneous Graph Prompt Learning via Structure-Conditioned Experts*](https://ijcai.org/proceedings/2026/309).\n- [KDD 2026] [*Unified Multi-Domain Graph Pre-training for Homogeneous and Heterogeneous Graphs via Domain-Specific Expert Encoding*](https://dl.acm.org/doi/abs/10.1145/3770855.3817734).\n- [WWW 2026] [*LEDA: Latent Semantic Distribution Alignment for Multi-domain Graph Pre-training*](https://dl.acm.org/doi/10.1145/3774904.3792126). (CCF-A, oral presentation)\n- [WWW 2026] [*Towards Graph Foundation Model: Node Feature Transfer Invariant Modeling on General Graphs*](https://dl.acm.org/doi/10.1145/3774904.3792236). (CCF-A, oral presentation)\n",
     "author": "",
     "tags": []
   },
@@ -163,7 +163,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "A new manuscript on circular RNA identification using genomic language model has been posted on bioRxiv:\n\nLi K, Wang W, Jiang J, Deng J, Zhang J, Qiu S, Zhang W. (2026). Circular RNA identification using a genomic language model and a small number of authenticated examples. bioRxiv preprint. doi:10.64898/2026.03.04.709677.",
+    "content": "A new manuscript from our group, [*Circular RNA identification using a genomic language model and a small number of authenticated examples*](https://doi.org/10.64898/2026.03.04.709677), is now available on bioRxiv.",
     "author": "",
     "tags": []
   },
@@ -175,7 +175,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Two new manuscript from our team report advances in depression research, including circuit-specific resting-state fMRI signatures for first-episode MDD and multimodal behavior scoring across chronic stress models has been posted on bioRxiv:\n\n(1) Tu Y, Hao K, Wang F, Qiu S, Zhang W. (2026). Circuit-specific resting-state fMRI signatures for stratifying first-episode major depressive disorder and predicting recurrence risk. bioRxiv preprint. doi:10.64898/2026.01.26.701909.\n\n(2) Tu Y., Fu Q., Li Y., Sun C., Zhu Y., Deng J., Qin H., Zeng X., Wang Y., Qiu S., Zhang W. (2026). Multimodal behavior scoring quantifies depression-like severity across chronic stress models and identifies stress-resilient mice. bioRxiv preprint. doi:10.64898/2026.01.26.701905.",
+    "content": "Two new manuscripts from our team reporting advances in depression research, including circuit-specific resting-state fMRI signatures for first-episode MDD and multimodal behavior scoring across chronic stress models, have been posted on bioRxiv:\n\n- [*Circuit-specific resting-state fMRI signatures for stratifying first-episode major depressive disorder and predicting recurrence risk*](https://doi.org/10.64898/2026.01.26.701909)\n- [*Multimodal behavior scoring quantifies depression-like severity across chronic stress models and identifies stress-resilient mice*](https://doi.org/10.64898/2026.01.26.701905)",
     "author": "",
     "tags": []
   },
@@ -187,7 +187,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong has a paper accepted to AAAI-2026, titled \"MUG: Meta-path-aware Universal Heterogeneous Graph Pre-Training\"",
+    "content": "Weixiong's paper, [*MUG: Meta-Path-Aware Universal Heterogeneous Graph Pre-Training*](https://ojs.aaai.org/index.php/AAAI/article/view/39718), has been accepted to [AAAI 2026].",
     "author": "",
     "tags": []
   },
@@ -199,7 +199,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Welcome Xin DIAO to the lab as Postdoc",
+    "content": "Welcome Xin DIAO to the lab as Postdoc.",
     "author": "",
     "tags": []
   },
@@ -211,7 +211,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Yan ZHU's work on a language model for PM2.5 and human health has been accepted to Environmental Science & Technology (a top journal in environmental science)",
+    "content": "Yan ZHU's work on a language model for PM2.5 and human health has been accepted to Environmental Science & Technology (a top journal in environmental science).",
     "author": "",
     "tags": []
   },
@@ -223,7 +223,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong will give a talk on Noncanonical circular RNAs as cancer diagnostic biomarkers at the [1st Asia Pacific Precision Oncology Conference](https://apacprecisiononcology.com) on 01/11/25",
+    "content": "Weixiong will give a talk on [*Noncanonical circular RNAs as cancer diagnostic biomarkers*](https://apacprecisiononcology.com/) at the **1st Asia Pacific Precision Oncology Conference** on 01/11/25.",
     "author": "",
     "tags": []
   },
@@ -235,7 +235,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong will give a keynote talk at [The 10th Big Data Forum for Life and Health Sciences](https://ngdc.cncb.ac.cn/conference/bdf2025) on 15/10/25",
+    "content": "Weixiong will give a keynote talk at [**The 10th Big Data Forum for Life and Health Sciences**](https://ngdc.cncb.ac.cn/conference/bdf2025) on 15/10/25.",
     "author": "",
     "tags": []
   },
@@ -247,7 +247,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Chunyu's paper, Adaptive control of dynamic networks, has been accepted to IEEE Trans on Network Science and Engineering",
+    "content": "Chunyu's paper, [*Adaptive control of dynamic networks*](https://www.semanticscholar.org/paper/Adaptive-Control-of-Dynamic-Networks-Pan-Zhang/4d2ec9edf87351a67418970a62d1ed8f44bc5826), has been accepted to IEEE Trans on Network Science and Engineering.",
     "author": "",
     "tags": []
   },
@@ -259,7 +259,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "[Cracking the Code of Complex Diseases](https://www.polyu.edu.hk/publications/excelximpact/en/issue/202516/cover-story/cracking-the-code-of-complex-diseases)",
+    "content": "[**Cracking the Code of Complex Diseases**](https://www.polyu.edu.hk/publications/excelximpact/en/issue/202516/cover-story/cracking-the-code-of-complex-diseases)",
     "author": "",
     "tags": []
   },
@@ -271,7 +271,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Yejun TAN, an RA in the lab, received both **Hong Kong PhD Fellowship (HKPFS)** and **PolyU Presidential PhD Fellowship (PPPFS)**",
+    "content": "Yejun TAN, an RA in the lab, received both **Hong Kong PhD Fellowship (HKPFS)** and **PolyU Presidential PhD Fellowship (PPPFS)**.",
     "author": "",
     "tags": []
   },
@@ -283,7 +283,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong has a paper accepted to ACM Transactions on Intelligent Systems and Technology. The title is 'Heterogeneous Graph Neural Networks using Self-supervised Reciprocally Contrastive Learning'",
+    "content": "Weixiong's paper, [*Heterogeneous Graph Neural Networks using Self-supervised Reciprocally Contrastive Learning*](https://dl.acm.org/doi/10.1145/3706115), has been accepted to ACM Transactions on Intelligent Systems and Technology.",
     "author": "",
     "tags": []
   },
@@ -331,7 +331,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "We built our first foundation model on genomics, called dnaGrinder. A preprint of the manuscript on dnaGrinder is available at arXiv",
+    "content": "We built our first foundation model on genomics, called [*dnaGrinder*](https://arxiv.org/abs/2409.15697). A preprint of the manuscript is available at arXiv.",
     "author": "",
     "tags": []
   },
@@ -355,7 +355,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong has been appointed to the position of Associate Director of PolyU Academy of Interdisciplinary Research (PAIR)",
+    "content": "Weixiong has been appointed to the position of Associate Director of PolyU Academy of Interdisciplinary Research (PAIR).",
     "author": "",
     "tags": []
   },
@@ -367,7 +367,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Welcome Chi ZHANG to the Lab as PhD student!\n\nAbebe EDAO received **Hong Kong PhD Fellowship (HKPFS)**",
+    "content": "Welcome Chi ZHANG to the Lab as PhD student!\n\nCongrats to Abebe EDAO on receiving the **Hong Kong PhD Fellowship (HKPFS)**!",
     "author": "",
     "tags": []
   },
@@ -379,7 +379,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong has a paper accepted to IJCAI-24. The title of the paper: Generalized taxonomy-guided graph neural networks",
+    "content": "Weixiong's paper, [*Generalized taxonomy-guided graph neural networks*](https://ijcai.org/proceedings/2024/289), has been accepted to [IJCAI 2024].",
     "author": "",
     "tags": []
   },
@@ -403,7 +403,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong published a paper with IEEE Transactions on Neural Networks and Learning Systems. The title of the paper: Analyzing heterogeneous networks with missing attributes by unsupervised contrastive learning",
+    "content": "Weixiong's paper, [*Analyzing heterogeneous networks with missing attributes by unsupervised contrastive learning*](https://ieeexplore.ieee.org/document/9724614/), has been published in IEEE Transactions on Neural Networks and Learning Systems.",
     "author": "",
     "tags": []
   },
@@ -427,7 +427,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Zhenqian WANG, a new coming student, received **PolyU Presidential PhD Fellowship**",
+    "content": "Zhenqian WANG, a new coming student, received **PolyU Presidential PhD Fellowship**.",
     "author": "",
     "tags": []
   },
@@ -439,7 +439,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Xin WANG, a new coming postdoc, received PolyU Distinguished Postdoctoral Fellowship",
+    "content": "Xin WANG, a new coming postdoc, received PolyU Distinguished Postdoctoral Fellowship.",
     "author": "",
     "tags": []
   },
@@ -451,7 +451,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Ke MA, a new coming student, received **PolyU Presidential PhD Fellowship**",
+    "content": "Ke MA, a new coming student, received **PolyU Presidential PhD Fellowship**.",
     "author": "",
     "tags": []
   },
@@ -463,7 +463,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Our paper on A neuroimaging-based precision medicine framework for depression was published online with Asian J Psychiatry",
+    "content": "Our paper, [*A neuroimaging-based precision medicine framework for depression*](https://pubmed.ncbi.nlm.nih.gov/37992593/), has been published online in Asian J Psychiatry.",
     "author": "",
     "tags": []
   },
@@ -475,7 +475,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong was selected into the list of \"Top 2% of Global Scientists\"",
+    "content": "Weixiong was selected into the list of [**Top 2% of Global Scientists**](https://www.polyu.edu.hk/hti/news-and-events/news/2023/most_cited-scientists/).",
     "author": "",
     "tags": []
   },
@@ -487,7 +487,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Our paper on Total network controllability analysis discovers explainable drugs for Covid-19 treatment was published in Biology Direct",
+    "content": "Our paper, [*Total network controllability analysis discovers explainable drugs for Covid-19 treatment*](https://link.springer.com/article/10.1186/s13062-023-00410-9), has been published in Biology Direct.",
     "author": "",
     "tags": []
   },
@@ -499,7 +499,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Shulan was promoted to Senior Research Fellow and took the position of STEM Lab manager",
+    "content": "Shulan was promoted to Senior Research Fellow and took the position of STEM Lab manager.",
     "author": "",
     "tags": []
   },
@@ -511,7 +511,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong was interviewed on NOW NEWS, a Hong Kong TV news station, to discuss the newly funded RGC Strategic Target Grant (STG) funding on developing AI/genomic technologies to diagnose and treat major psychiatric disorders",
+    "content": "Weixiong was interviewed on NOW NEWS, a Hong Kong TV news station, to discuss the newly funded RGC Strategic Target Grant (**STG**) funding on **developing AI/genomic technologies to diagnose and treat major psychiatric disorders**.",
     "author": "",
     "tags": []
   },
@@ -523,7 +523,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong, as project PC, received RGC Strategic Target Grant (STG) funding (five years and $37 million) to develop AI, genomic and biomedical technologies for developing genetic and neuroimaging markers and integrative approaches for objective diagnosis and personalized therapy of major psychiatric disorders, including depression, schizophrenia, and bipolar disorder",
+    "content": "Weixiong, as project PC, received RGC Strategic Target Grant (**STG**) funding (five years and **$37 million**) to develop AI, genomic and biomedical technologies for developing genetic and neuroimaging markers and integrative approaches for objective diagnosis and personalized therapy of major psychiatric disorders, including depression, schizophrenia, and bipolar disorder.",
     "author": "",
     "tags": []
   },
@@ -535,7 +535,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Our paper on cancer-keeper genes as therapeutic targets published online with iScience, a Cell Press journal",
+    "content": "Our paper, [*Cancer-keeper genes as therapeutic targets*](https://www.cell.com/iscience/fulltext/S2589-0042(23)01373-1), has been published online in iScience, a Cell Press journal.",
     "author": "",
     "tags": []
   },
@@ -547,7 +547,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Dr. Shulan QIU joined the lab as Research Fellow",
+    "content": "Dr. Shulan QIU joined the lab as Research Fellow.",
     "author": "",
     "tags": []
   },
@@ -559,7 +559,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "This is a joint work with Professors Di JIN and Dongxiao HE's groups at Tianjin University. The title of the paper: Constructive learning meets homophily: Two birds with one stone",
+    "content": "A joint work with Professors Di JIN and Dongxiao HE's groups at Tianjin University, [*Contrastive learning meets homophily: Two birds with one stone*](https://proceedings.mlr.press/v202/he23c.html), has been accepted to [ICML 2023].",
     "author": "",
     "tags": []
   },
@@ -571,7 +571,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "This is a joint work with Professors Di JIN and Dongxiao HE's groups at Tianjin University. The title of the paper: A survey of community detection approaches: From statistical modeling to deep learning",
+    "content": "A joint work with Professors Di JIN and Dongxiao HE's groups at Tianjin University, [*A survey of community detection approaches: From statistical modeling to deep learning*](https://ieeexplore.ieee.org/abstract/document/9511798/), has been published in IEEE Transactions on Knowledge and Data Engineering.",
     "author": "",
     "tags": []
   },
@@ -583,7 +583,7 @@
     "published": true,
     "layout": "post",
     "group": "news",
-    "content": "Weixiong received Health and Medical Research Fund (HMRF, three years and $1.4 million) to study schizophrenia using systems biology approaches",
+    "content": "Weixiong received Health and Medical Research Fund (**HMRF**, three years and **$1.4 million**) to study schizophrenia using systems biology approaches.",
     "author": "",
     "tags": []
   }

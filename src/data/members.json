@@ -9,7 +9,7 @@
   ],
   "image": "/img/members/SunQianzhe.jpg",
   "position": "Ph.D. Student",
-  "description": "Qianzhe SUN received his bachelor's degree in Financial Mathematics from Xi'an Jiaotong-Liverpool University and his master's degree in Biostatistics Data Science from Yale University. His previous research focused on statistical genomics and clinical trials, particularly on deep learning applications in spatial transcriptomics. Currently, in Prof. ZHANG's lab, he is working on developing and applying statistical and machine learning/AI methods to genome-wide association studies (GWAS) and longitudinal studies in healthcare."
+  "description": "Qianzhe received his bachelor's degree in Financial Mathematics from Xi'an Jiaotong-Liverpool University and his master's degree in Biostatistics Data Science from Yale University. His previous research focused on statistical genomics and clinical trials, particularly on deep learning applications in spatial transcriptomics. Currently, in Prof. ZHANG's lab, he is working on developing and applying statistical and machine learning/AI methods to genome-wide association studies (GWAS) and longitudinal studies in healthcare."
 },
   {
   "name": "Zixu GENG",
@@ -21,7 +21,7 @@
   ],
   "image": "/img/members/GengZixu.jpg",
   "position": "Ph.D. Student",
-  "description": "He received his Bachelor's degree from Duke Kunshan University and Duke University, and his Master's degree in Electrical and Computer Engineering from Duke University. His previous research focused on artificial intelligence for healthcare, particularly multimodal learning and wearable sensing for neurological disease assessment. Currently, as a Ph.D. student in Prof. ZHANG's lab, he is interested in developing deep learning and foundation models for neuroimaging, with a particular focus on MRI/fMRI representation learning and computational neuroscience."
+  "description": "Zixu received his Bachelor's degree from Duke Kunshan University and Duke University, and his Master's degree in Electrical and Computer Engineering from Duke University. His previous research focused on artificial intelligence for healthcare, particularly multimodal learning and wearable sensing for neurological disease assessment. Currently, as a Ph.D. student in Prof. ZHANG's lab, he is interested in developing deep learning and foundation models for neuroimaging, with a particular focus on MRI/fMRI representation learning and computational neuroscience."
 },
 {
   "name": "Keyang ZHENG",
@@ -45,7 +45,7 @@
     ],
     "image": "/img/members/AbebeEdao.jpg",
     "position": "Ph.D. Student",
-    "description": "Abebe Edao earned a Bachelor of science degree in Medical Laboratory Technology and a Master's degree in Clinical Chemistry from Addis Ababa University, Ethiopia."
+    "description": "Abebe earned a Bachelor of science degree in Medical Laboratory Technology and a Master's degree in Clinical Chemistry from Addis Ababa University, Ethiopia."
   },
   {
     "name": "Jing DENG",
@@ -131,7 +131,7 @@
     ],
     "image": "/img/members/Suncanghao.jpg",
     "position": "Ph.D. Student",
-    "description": "He earned his bachelor's degree in Medical Laboratory Technology from Dalian Medical University. Currently, he is pursuing an MPhil under the supervision of Professor ZHANG, focusing on molecular biology and computational biology."
+    "description": "Canghao earned his bachelor's degree in Medical Laboratory Technology from Dalian Medical University. Currently, he is pursuing an MPhil under the supervision of Professor ZHANG, focusing on molecular biology and computational biology."
   },
   {
     "name": "Yue TU, Ph.D.",
@@ -181,7 +181,7 @@
     ],
     "image": "/img/members/FuQinghui.jpg",
     "position": "Ph.D. Student",
-    "description": "Qinghui FU earned her bachelor's degree in Pharmacy from Shenzhen University and a master's degree in Medical Microbiology from The University of Manchester. Currently, in ZHANG's lab, she is working on utilizing behavioral models and molecular methods to understand the neural and immunological mechanisms underlying depression."
+    "description": "Qinghui earned her bachelor's degree in Pharmacy from Shenzhen University and a master's degree in Medical Microbiology from The University of Manchester. Currently, in ZHANG's lab, she is working on utilizing behavioral models and molecular methods to understand the neural and immunological mechanisms underlying depression."
   },
   {
     "name": "Nan HAN",
@@ -193,10 +193,10 @@
     ],
     "image": "/img/members/HanNan.jpg",
     "position": "Ph.D. Student",
-    "description": "Nan HAN completed her Bachelor's degree in Bioinformatics at Harbin Medical University, where she researched enhancer and miRNA/lncRNA regulation with Prof. Juan XU. She then earned her Master's degree in Bioinformatics from the Beijing Institute of Genomics, Chinese Academy of Sciences / China National Center for Bioinformation, conducting research on alternative splicing and their role in development with Prof. Zhaoqi LIU. Currently, in Prof. ZHANG’s lab, she focuses on epigenetic signals and their role in depression."
+    "description": "Nan completed her Bachelor's degree in Bioinformatics at Harbin Medical University, where she researched enhancer and miRNA/lncRNA regulation with Prof. Juan XU. She then earned her Master's degree in Bioinformatics from the Beijing Institute of Genomics, Chinese Academy of Sciences / China National Center for Bioinformation, conducting research on alternative splicing and their role in development with Prof. Zhaoqi LIU. Currently, in Prof. ZHANG’s lab, she focuses on epigenetic signals and their role in depression."
   },
   {
-    "name": "Yin HUANG, Ph.D.",
+    "name": "Yin HUANG",
     "startdate": [
       "2024-05-01"
     ],
@@ -265,7 +265,7 @@
     ],
     "image": "/img/members/PengYuling.jpg",
     "position": "Research Assistant",
-    "description": "Yuling PENG obtained her bachelor's degree from Southwest Medical University and her academic master's degree from Guangzhou Medical University. During her master's studies, she focused on basic research. Currently, she works as a research assistant in Professor ZHANG's lab, where she primarily conducts molecular experiments and animal studies."
+    "description": "Yuling obtained her bachelor's degree from Southwest Medical University and her academic master's degree from Guangzhou Medical University. During her master's studies, she focused on basic research. Currently, she works as a research assistant in Professor ZHANG's lab, where she primarily conducts molecular experiments and animal studies."
   },
   {
     "name": "Haoning QIN",
@@ -361,7 +361,7 @@
     ],
     "image": "/img/members/ZhangFei.png",
     "position": "Ph.D. Student",
-    "description": "Fei ZHANG earned a bachelor's degree from the School of Mathematics and Statistics, Central South University, and a master's degree from Weill Medical College of Cornell University. In ZHANG's lab, she researches linkage disequilibrium, haplotype blocks, and SNP causality to develop novel GWAS models and uncover psychiatric disorder mechanisms."
+    "description": "Fei earned a bachelor's degree from the School of Mathematics and Statistics, Central South University, and a master's degree from Weill Medical College of Cornell University. In ZHANG's lab, she researches linkage disequilibrium, haplotype blocks, and SNP causality to develop novel GWAS models and uncover psychiatric disorder mechanisms."
   },
   {
     "name": "Jie ZHANG",
@@ -373,7 +373,7 @@
     ],
     "image": "/img/members/ZhangJie.jpg",
     "position": "Ph.D. Student",
-    "description": "Jie ZHANG received her  Bachelor's degree in clinical medicine and master's degree in clinical oncology from WuHan University, where she focused on the colorectal cancer basic research supervised by prof. Qibin SONG. In ZHANG lab, she will pay attention on the biogenesis and function of circular RNA."
+    "description": "Jie received her Bachelor's degree in clinical medicine and master's degree in clinical oncology from WuHan University, where she focused on the colorectal cancer basic research supervised by prof. Qibin SONG. In ZHANG lab, she will pay attention on the biogenesis and function of circular RNA."
   },
   {
     "name": "Yan ZHU",

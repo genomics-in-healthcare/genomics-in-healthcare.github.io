@@ -1,4 +1,59 @@
 /* Home page specific styles */
+.lab-facility-card {
+  width: calc(100% - 32px);
+  max-width: 1120px;
+  margin: 24px auto;
+  padding: 24px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+}
+
+.lab-facility-description {
+  font-size: 1.5rem;
+  line-height: 1.75;
+  color: #334155;
+  text-align: left;
+}
+
+.lab-facility-description h3 {
+  margin: 0 0 8px;
+  font-size: inherit;
+}
+
+.lab-facility-description ul {
+  margin: 0;
+  padding-left: 28px;
+  list-style-type: disc;
+}
+
+.lab-facility-images--dry,
+.lab-facility-images--wet {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.lab-facility-images--wet {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+  .lab-facility-description {
+    font-size: 1.1rem;
+  }
+
+  .lab-facility-images--dry,
+  .lab-facility-images--wet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lab-facility-card {
+    padding: 20px 8px;
+  }
+}
+
 
 /* Hero section base styles */
 .hero-section {
@@ -97,7 +152,7 @@
 .md-main-content section:not(.hero-section) > div[style*="font-size: 1.25rem"],
 .md-main-content section:not(.hero-section) > div[style*="font-size: 1.25rem"] p,
 .md-main-content section:not(.hero-section) h2 {
-  font-family: 'Inter', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif !important;
+  font-family: var(--site-font) !important;
 }
 
 /* Non-hero section letter spacing */
@@ -115,7 +170,7 @@
 .lab-description-text p,
 .funding-title {
   color: #334155 !important;
-  font-family: 'Inter', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif !important;
+  font-family: var(--site-font) !important;
   letter-spacing: normal !important;
   text-align: center !important;
   line-height: 1.6 !important;
@@ -133,7 +188,25 @@
 }
 
 /* Full-width hero section responsive styles */
+.lab-summary-list {
+  width: fit-content;
+  max-width: 100%;
+  margin: 8px auto 0;
+  padding-left: 24px;
+  font-family: var(--site-font);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: #334155;
+  text-align: left;
+  list-style-type: disc;
+}
+
 @media (max-width: 768px) {
+  .lab-summary-list {
+    font-size: 1.1rem;
+  }
+
   .hero-section {
     width: 100vw !important;
     max-width: 100vw !important;
@@ -161,8 +234,8 @@
     margin: 0 !important;
     width: 100% !important;
     display: block !important;
-    line-height: 1.5 !important;
-    font-family: 'Georgia', 'Times New Roman', 'serif' !important;
+    line-height: 1.75 !important;
+    font-family: var(--site-font) !important;
     font-weight: 400 !important;
     letter-spacing: 0.01em !important;
     word-wrap: break-word !important;
@@ -231,8 +304,8 @@
     margin: 0 !important;
     width: 100% !important;
     display: block !important;
-    line-height: 1.5 !important;
-    font-family: 'Georgia', 'Times New Roman', 'serif' !important;
+    line-height: 1.75 !important;
+    font-family: var(--site-font) !important;
     font-weight: 400 !important;
     letter-spacing: 0.01em !important;
     word-wrap: break-word !important;

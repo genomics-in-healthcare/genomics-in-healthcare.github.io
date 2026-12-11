@@ -50,7 +50,7 @@ const Members: FC = () => {
             Alumni
           </h2>
           {alumniMembers.map((member) => (
-            <MemberCard key={member.name} member={member} />
+            <MemberCard key={member.name} member={member} showDetails={false} />
           ))}
         </div>
       )}

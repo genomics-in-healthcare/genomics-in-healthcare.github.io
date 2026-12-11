@@ -14,7 +14,7 @@
   font-size: 15px !important;
   display: flex;
   align-items: flex-start;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   line-height: 1.2;
   overflow-x: hidden;
   box-sizing: border-box;
@@ -37,13 +37,13 @@
   font-size: 15px;
   color: #444;
   font-weight: 500;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   flex-shrink: 0;
 }
 
 .software-description {
   flex: 1;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   font-size: 15px !important;
   color: #222;
   letter-spacing: normal;
@@ -58,14 +58,14 @@
   font-size: 15px !important;
   margin-top: 16px;
   margin-bottom: 10px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   color: #222;
   font-weight: 700;
   padding-left: 10px;
 }
 
 .intro-text {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   font-size: 15px !important;
   line-height: 1.2;
   margin-bottom: 10px;
@@ -76,7 +76,7 @@
 a {
   color: #1a73e8;
   text-decoration: none;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
 }
 
 a:hover {

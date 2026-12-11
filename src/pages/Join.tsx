@@ -4,7 +4,7 @@ const Join: FC = () => {
   return (
     <div className="join-container">
         <p className="intro-text">
-          We welcome applicants with backgrounds in Computer Science and Engineering, Biology, Computational Biology, Genomics, Biomedical Engineering, Medicine and related disciplines to join the Hong Kong Jockey Club STEM Laboratory of Genomics and AI in Healthcare.
+          We welcome applicants with backgrounds in <span className="join-discipline">Computer Science and Engineering</span>, <span className="join-discipline">Biology</span>, <span className="join-discipline">Computational Biology</span>, <span className="join-discipline">Genomics</span>, <span className="join-discipline">Biomedical Engineering</span>, <span className="join-discipline">Medicine</span> and <span className="join-discipline">related disciplines</span> to join the Hong Kong Jockey Club STEM Laboratory of Genomics and AI in Healthcare!
         </p>
 
         <h2 className="section-header">

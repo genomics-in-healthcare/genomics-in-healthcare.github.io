@@ -10,14 +10,14 @@
   font-size: 15px !important;
   margin-top: 16px;
   margin-bottom: 10px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   color: #222;
   font-weight: 700;
   padding-left: 10px;
 }
 
 .intro-text {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   font-size: 15px !important;
   line-height: 1.35;
   margin-bottom: 10px;
@@ -41,7 +41,7 @@
 .conference-table {
   width: 100%;
   border-collapse: collapse;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
   font-size: 14px;
   line-height: 1.35;
 }
@@ -76,7 +76,7 @@
 }
 
 .conference-deadline {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: var(--site-font);
   font-size: 13px;
   white-space: nowrap;
 }
@@ -106,9 +106,9 @@
 }
 
 .conferences-container a {
-  color: #1a73e8;
+  color: var(--site-link-red);
   text-decoration: none;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--site-font);
 }
 
 .conferences-container a:hover {

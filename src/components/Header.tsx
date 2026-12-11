@@ -29,6 +29,25 @@ const Header: FC = () => {
     setDrawerOpen(false)
   }
 
+  useEffect(() => {
+    if (!drawerOpen) return
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setDrawerOpen(false)
+        document.getElementById('menuButton')?.focus()
+      }
+    }
+    const handleResize = () => {
+      if (window.innerWidth >= 992) setDrawerOpen(false)
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    window.addEventListener('resize', handleResize)
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown)
+      window.removeEventListener('resize', handleResize)
+    }
+  }, [drawerOpen])
+
   const getActiveGroup = () => {
     const currentPath = location.pathname
     const navItem = navigation.find(item => {
@@ -47,7 +66,9 @@ const Header: FC = () => {
           <button
             className="md-button md-button--text md-menu-button"
             id="menuButton"
-            aria-label="Open menu"
+            aria-label={drawerOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={drawerOpen}
+            aria-controls="navigationDrawer"
             onClick={toggleDrawer}
             style={{ color: '#64748b' }}
           >
@@ -90,7 +111,7 @@ const Header: FC = () => {
                   borderRadius: '4px',
                   transition: 'background-color 0.15s ease',
                   fontSize: '1.125rem',
-                  fontFamily: "'Inter', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif",
+                  fontFamily: 'var(--site-font)',
                 }}
               >
                 {link.name}
@@ -100,31 +121,9 @@ const Header: FC = () => {
         </div>
       </header>
 
-      <aside className={`md-navigation-drawer ${drawerOpen ? 'open' : ''}`} id="navigationDrawer">
+      <aside className={`md-navigation-drawer ${drawerOpen ? 'open' : ''}`} id="navigationDrawer" aria-label="Site navigation" aria-hidden={!drawerOpen}>
         <div className="md-navigation-drawer__header">
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div style={{ display: 'flex', alignItems: 'center', flex: 1 }}>
-              <Link
-                to="/"
-                onClick={closeDrawer}
-                style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', color: 'inherit' }}
-              >
-                <img
-                  className="md-navigation-drawer__logo"
-                  src={siteConfig.static('img/logo/logo.png')}
-                  alt="JC STEM Lab"
-                  style={{ height: '43px', marginRight: '14px' }}
-                />
-                <div>
-                  <div style={{ fontSize: '0.8125rem', fontWeight: 600, color: '#64748b', lineHeight: 1.25 }}>
-                    Hong Kong JC STEM Lab
-                  </div>
-                  <div style={{ fontSize: '1.125rem', color: '#1e3a8a', lineHeight: 1.25, fontWeight: 550 }}>
-                    Genomics and AI in Healthcare
-                  </div>
-                </div>
-              </Link>
-            </div>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }}>
             <button
               className="md-button md-button--text md-close-button"
               id="closeDrawerButton"
@@ -146,13 +145,8 @@ const Header: FC = () => {
               to={link.link}
               onClick={closeDrawer}
               className={`md-navigation-drawer__item ${activeGroup === link.group ? 'active' : ''}`}
+              aria-current={activeGroup === link.group ? 'page' : undefined}
               tabIndex={0}
-              style={{
-                backgroundColor: 'transparent !important',
-                color: '#1a1c1e !important',
-                border: 'none !important',
-                boxShadow: 'none !important',
-              }}
             >
               {link.name}
             </Link>

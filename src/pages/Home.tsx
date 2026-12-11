@@ -59,19 +59,19 @@ const Home: FC = () => {
             fontSize: '1.5rem',
             fontWeight: 400,
             margin: 0,
-            lineHeight: 1.5,
+            lineHeight: 1.75,
             color: '#334155',
             textShadow: '1px 1px 2px rgba(0,0,0,0.06)',
             textAlign: 'center',
             width: '100%',
             display: 'block',
-            fontFamily: "'Georgia', 'Times New Roman', 'serif'",
+            fontFamily: 'var(--site-font)',
             letterSpacing: '0.02em',
             wordWrap: 'break-word',
             overflowWrap: 'break-word',
             hyphens: 'auto'
           }}>
-            Our mission is to advance AI and genomic technologies to enable personalized diagnosis and treatment for complex diseases, especially cancer and neuropsychiatric disorders like depression and schizophrenia. We focus on developing and combining AI with biological techniques, including reliable, explainable machine learning and single-cell spatial transcriptomics. Our research is highly interdisciplinary, spanning AI, data science, molecular biology, genetics, genomics, and neuroscience
+            Our mission is to <span style={{ color: 'var(--site-link-red)' }}>advance AI and genomic technologies to enable personalized diagnosis and treatment for complex diseases</span>, especially cancer and neuropsychiatric disorders like depression and schizophrenia. We focus on developing and combining AI with biological techniques, including reliable, explainable machine learning and single-cell spatial transcriptomics. Our research is highly interdisciplinary, spanning AI, data science, molecular biology, genetics, genomics, and neuroscience
           </h1>
         </div>
       </section>
@@ -83,6 +83,7 @@ const Home: FC = () => {
         <section className="lab-description-section" style={{ margin: '24px 0 8px 0', position: 'relative' }}>
           <div style={{
             display: 'flex',
+            flexDirection: 'column',
             alignItems: 'center',
             justifyContent: 'center',
             marginBottom: '16px',
@@ -110,53 +111,30 @@ const Home: FC = () => {
                 padding: 0,
                 lineHeight: 1.6
               }}>
-                Our Laboratory combines<br />a computational biology lab (the Dry Lab) and a molecular biology lab (the Wet Lab)
+                Our Laboratory combines:
               </span>
             </h2>
-          </div>
-          <div style={{
-            width: '100%',
-            maxWidth: '800px',
-            margin: '0 auto',
-            color: '#334155',
-            lineHeight: 1.6,
-            fontSize: '1.25rem',
-            paddingLeft: 'clamp(16px, 2.5vw, 32px)',
-            paddingRight: 'clamp(16px, 2.5vw, 32px)',
-            boxSizing: 'border-box'
-          }}>
-            <p style={{
-              margin: '0 0 10px 0',
-              fontWeight: 500,
-              textAlign: 'center',
-              letterSpacing: 'normal',
-              color: '#334155'
-            }}>
-              The Dry Lab features a high-performance computing setup, including GPU and CPU clusters, large disk arrays, and filer servers
-            </p>
+            <ul className="lab-summary-list">
+              <li>A computational biology lab (the Dry Lab)</li>
+              <li>A molecular biology lab (the Wet Lab)</li>
+            </ul>
           </div>
         </section>
 
+        <section className="lab-facility-card" aria-label="Dry Lab">
+          <div className="lab-facility-description">
+            <h3><strong>The Dry Lab</strong></h3>
+            <ul>
+              <li>Features a high-performance computing setup, including GPU and CPU clusters, large disk arrays, and filer servers</li>
+            </ul>
+          </div>
         {/* Dry Lab Images */}
-        <div className="lab-images" style={{
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          gap: '20px',
-          margin: '20px 0',
-          width: '100%',
-          maxWidth: '1000px',
-          marginLeft: 'auto',
-          marginRight: 'auto',
-          paddingLeft: 'clamp(16px, 2.5vw, 32px)',
-          paddingRight: 'clamp(16px, 2.5vw, 32px)',
-          boxSizing: 'border-box'
-        }}>
+        <div className="lab-images lab-facility-images--dry">
           <img 
             src={siteConfig.static('img/data_center.jpg')} 
             alt="Data Center - CPU and GPU clusters" 
             style={{
-              width: '45%',
+              width: '100%',
               height: '300px',
               objectFit: 'cover',
               boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
@@ -166,59 +144,31 @@ const Home: FC = () => {
             src={siteConfig.static('img/office_workspace.jpg')} 
             alt="Office Workspace - Computational Biology Lab" 
             style={{
-              width: '45%',
+              width: '100%',
               height: '300px',
               objectFit: 'cover',
               boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
             }}
           />
         </div>
+        </section>
 
+        <section className="lab-facility-card" aria-label="Wet Lab">
         {/* Wet Lab Description */}
-        <div className="lab-description-text" style={{
-          width: '100%',
-          maxWidth: '800px',
-          margin: '20px auto',
-          color: '#334155',
-          lineHeight: 1.6,
-          fontSize: '1.25rem',
-          paddingLeft: 'clamp(16px, 2.5vw, 32px)',
-          paddingRight: 'clamp(16px, 2.5vw, 32px)',
-          boxSizing: 'border-box'
-        }}>
-          <p style={{
-            margin: '0 0 20px 0',
-            fontWeight: 500,
-            textAlign: 'center',
-            letterSpacing: 'normal',
-            color: '#334155'
-          }}>
-            The Wet Lab is equipped for molecular biology research and animal study, including high-throughput sequencers
-          </p>
+        <div className="lab-facility-description">
+          <h3><strong>The Wet Lab</strong></h3>
+          <ul>
+            <li>Equipped for molecular biology research and animal study, including high-throughput sequencers</li>
+          </ul>
         </div>
 
         {/* Wet Lab Images */}
-        <div className="lab-images" style={{
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          gap: '15px',
-          margin: '20px 0',
-          width: '100%',
-          maxWidth: '1200px',
-          marginLeft: 'auto',
-          marginRight: 'auto',
-          flexWrap: 'wrap',
-          paddingLeft: 'clamp(16px, 2.5vw, 32px)',
-          paddingRight: 'clamp(16px, 2.5vw, 32px)',
-          boxSizing: 'border-box'
-        }}>
+        <div className="lab-images lab-facility-images--wet">
           <img 
             src={siteConfig.static('img/wet_lab1.jpg')} 
             alt="Wet Lab - Molecular Biology Research Facility 1" 
             style={{
-              width: '30%',
-              minWidth: '280px',
+              width: '100%',
               height: '300px',
               objectFit: 'cover',
               boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
@@ -228,8 +178,7 @@ const Home: FC = () => {
             src={siteConfig.static('img/wet_lab2.jpg')} 
             alt="Wet Lab - Molecular Biology Research Facility 2" 
             style={{
-              width: '30%',
-              minWidth: '280px',
+              width: '100%',
               height: '300px',
               objectFit: 'cover',
               boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
@@ -239,14 +188,14 @@ const Home: FC = () => {
             src={siteConfig.static('img/wet_lab3.jpg')} 
             alt="Wet Lab - Molecular Biology Research Facility 3" 
             style={{
-              width: '30%',
-              minWidth: '280px',
+              width: '100%',
               height: '300px',
               objectFit: 'cover',
               boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
             }}
           />
         </div>
+        </section>
       </div>
 
       {/* Funding Partners Section */}

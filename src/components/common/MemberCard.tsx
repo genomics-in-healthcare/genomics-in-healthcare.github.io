@@ -7,6 +7,7 @@ import './MemberCard.css'
 
 interface Member {
   name: string
+  position?: string
   image: string
   altimage?: string
   email?: string
@@ -24,9 +25,10 @@ interface Member {
 
 interface MemberCardProps {
   member: Member
+  showDetails?: boolean
 }
 
-const MemberCard: FC<MemberCardProps> = memo(function MemberCard({ member }) {
+const MemberCard: FC<MemberCardProps> = memo(function MemberCard({ member, showDetails = true }) {
   const [imageSrc, setImageSrc] = useState(member.image)
   const normalizedEmail = normalizeEmail(member.email)
   const displayEmail = normalizedEmail ? obfuscateEmail(normalizedEmail) : null
@@ -56,7 +58,10 @@ const MemberCard: FC<MemberCardProps> = memo(function MemberCard({ member }) {
   const iconLinks = activeSocialLinks.filter(link => !link.isButton)
 
   return (
-    <Card className="member-card" id={member.name}>
+    <Card
+      className={`member-card${member.position === 'Principal Investigator' ? ' member-card--pi' : ''}${!showDetails ? ' member-card--summary' : ''}`}
+      id={member.name}
+    >
       <div className="member-card__photo-wrapper">
         <Image
           src={imageSrc}
@@ -70,6 +75,7 @@ const MemberCard: FC<MemberCardProps> = memo(function MemberCard({ member }) {
       <div className="member-card__info">
         <h3 className="member-card__name">{member.name}</h3>
 
+        {showDetails && <>
         {member.pronouns && (
           <p className="member-card__position">{member.pronouns}</p>
         )}
@@ -124,6 +130,7 @@ const MemberCard: FC<MemberCardProps> = memo(function MemberCard({ member }) {
             <ReactMarkdown>{member.description}</ReactMarkdown>
           </div>
         )}
+        </>}
       </div>
     </Card>
   )
