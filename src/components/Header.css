@@ -34,7 +34,7 @@ body.home .md-app-bar h1,
 
 body.home .md-app-bar .md-button--active,
 .md-app-bar.home .md-button--active {
-  color: #1e40af !important;
+  color: #b08b57 !important;
 }
 
 /* Scrolled navbar styles */
@@ -53,7 +53,7 @@ body.home .md-app-bar .md-button--active,
 }
 
 .md-app-bar .md-button--active {
-  color: #1e40af;
+  color: #b08b57;
   background-color: transparent;
   font-weight: 600;
 }
@@ -84,7 +84,7 @@ body.home .md-app-bar .md-button--active,
 
   /* Material Design button active state */
   .md-button--active {
-    color: #1e40af !important;
+    color: #b08b57 !important;
     background-color: transparent !important;
     font-weight: 600 !important;
   }

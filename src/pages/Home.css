@@ -10,14 +10,14 @@
 }
 
 .lab-facility-description {
-  font-size: 1.5rem;
+  font-size: 20px;
   line-height: 1.75;
   color: #334155;
   text-align: left;
 }
 
 .lab-facility-description h3 {
-  margin: 0 0 8px;
+  margin: 0 0 12px;
   font-size: inherit;
 }
 
@@ -25,6 +25,11 @@
   margin: 0;
   padding-left: 28px;
   list-style-type: disc;
+  color: var(--site-muted-brown);
+}
+
+.lab-summary-list > li + li {
+  margin-top: 4px;
 }
 
 .lab-facility-images--dry,
@@ -41,7 +46,7 @@
 
 @media (max-width: 768px) {
   .lab-facility-description {
-    font-size: 1.1rem;
+    font-size: 20px;
   }
 
   .lab-facility-images--dry,
@@ -145,17 +150,17 @@
 
 .home-intro__chevrons > span:nth-child(1) {
   top: 0;
-  background-color: #a8d2f0;
+  background-color: #c9e3f5;
 }
 
 .home-intro__chevrons > span:nth-child(2) {
   top: 13px;
-  background-color: #8fcbe9;
+  background-color: #b9e0f1;
 }
 
 .home-intro__chevrons > span:nth-child(3) {
   top: 26px;
-  background-color: #83d7e3;
+  background-color: #b3e7ed;
 }
 
 .home-intro__arrow:focus-visible {
@@ -252,7 +257,7 @@
 .lab-description-section > div[style*="font-size: 1.25rem"] p,
 .lab-description-text,
 .lab-description-text p {
-  font-size: 1.5rem !important;
+  font-size: 20px !important;
 }
 
 /* Non-hero section font consistency */
@@ -280,7 +285,7 @@
   font-family: var(--site-font) !important;
   letter-spacing: normal !important;
   text-align: center !important;
-  line-height: 1.6 !important;
+  line-height: 1.75 !important;
 }
 
 .lab-description-section h2,
@@ -301,9 +306,9 @@
   margin: 8px auto 0;
   padding-left: 24px;
   font-family: var(--site-font);
-  font-size: 1.5rem;
+  font-size: 20px;
   font-weight: 600;
-  line-height: 1.6;
+  line-height: 1.75;
   color: #334155;
   text-align: left;
   list-style-type: disc;
@@ -311,7 +316,7 @@
 
 @media (max-width: 768px) {
   .lab-summary-list {
-    font-size: 1.1rem;
+    font-size: 20px;
   }
 
   .home-intro__text {
@@ -319,8 +324,8 @@
   }
   
   .hero-section h1 {
-    font-size: 1.1rem !important;
-    text-align: center !important;
+    font-size: 23px !important;
+    text-align: justify !important;
     margin: 0 !important;
     width: 100% !important;
     display: block !important;
@@ -336,18 +341,18 @@
   
   .lab-description-section h2,
   .lab-description-section h2 span {
-    font-size: 1.1rem !important;
+    font-size: 20px !important;
   }
   
   .lab-description-section > div[style*="font-size: 1.25rem"] p,
   .lab-description-text p,
   .funding-title {
     color: #334155 !important;
-    font-size: 1.1rem !important;
+    font-size: 20px !important;
   }
   
   .hero-section p {
-    font-size: 1rem !important;
+    font-size: 20px !important;
     max-width: 100% !important;
     padding: 0 !important;
     word-wrap: break-word !important;
@@ -372,8 +377,8 @@
   }
   
   .hero-section h1 {
-    font-size: 1rem !important;
-    text-align: center !important;
+    font-size: 23px !important;
+    text-align: justify !important;
     margin: 0 !important;
     width: 100% !important;
     display: block !important;
@@ -389,18 +394,18 @@
   
   .lab-description-section h2,
   .lab-description-section h2 span {
-    font-size: 1rem !important;
+    font-size: 20px !important;
   }
   
   .lab-description-section > div[style*="font-size: 1.25rem"] p,
   .lab-description-text p,
   .funding-title {
     color: #334155 !important;
-    font-size: 1rem !important;
+    font-size: 20px !important;
   }
   
   .hero-section p {
-    font-size: 0.9rem !important;
+    font-size: 20px !important;
     max-width: 100% !important;
     padding: 0 !important;
     word-wrap: break-word !important;
@@ -414,20 +419,20 @@
   }
   
   .hero-section h1 {
-    font-size: 0.95rem !important;
-    line-height: 1.4 !important;
+    font-size: 23px !important;
+    line-height: 1.75 !important;
   }
   
   .lab-description-section h2,
   .lab-description-section h2 span {
-    font-size: 0.95rem !important;
+    font-size: 20px !important;
   }
   
   .lab-description-section > div[style*="font-size: 1.25rem"] p,
   .lab-description-text p,
   .funding-title {
     color: #334155 !important;
-    font-size: 0.95rem !important;
+    font-size: 20px !important;
   }
 }
 

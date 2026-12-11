@@ -3,7 +3,7 @@
   width: 100%;
   max-width: 1040px;
   margin: 0 auto;
-  padding: 18px 16px 0 16px;
+  padding: 56px 16px 0 16px;
 }
 
 .section-header {
@@ -54,13 +54,14 @@
 
 .join-container .card-body {
   font-family: var(--site-font);
-  font-size: 16px;
+  font-size: 15px;
   color: var(--site-muted-brown);
   line-height: 28px;
   margin: 0;
   padding: 0;
   text-indent: 0;
   text-align: left;
+  text-align-last: left;
 }
 
 .contact-box {

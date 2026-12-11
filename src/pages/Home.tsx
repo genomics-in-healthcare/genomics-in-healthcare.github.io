@@ -40,13 +40,14 @@ const Home: FC = () => {
       >
         <div className="home-intro__text">
           <h1 style={{
-            fontSize: '1.5rem',
+            fontSize: '23px',
             fontWeight: 400,
             margin: 0,
             lineHeight: 1.75,
             color: '#334155',
             textShadow: '1px 1px 2px rgba(0,0,0,0.06)',
-            textAlign: 'center',
+            textAlign: 'justify',
+            textAlignLast: 'left',
             width: '100%',
             display: 'block',
             fontFamily: 'var(--site-font)',
@@ -100,34 +101,34 @@ const Home: FC = () => {
             boxSizing: 'border-box'
           }}>
             <h2 style={{
-              fontSize: '1.5rem',
+              fontSize: '20px',
               fontWeight: 600,
               margin: 0,
               color: '#334155',
               position: 'relative',
               textAlign: 'center',
-              lineHeight: 1.6
+              lineHeight: 1.75
             }}>
               <span style={{
                 position: 'relative',
                 zIndex: 1,
                 background: '#f8f9fa',
                 padding: 0,
-                lineHeight: 1.6
+                lineHeight: 1.75
               }}>
                 Our Laboratory combines:
               </span>
             </h2>
             <ul className="lab-summary-list">
-              <li>A computational biology lab (the Dry Lab)</li>
-              <li>A molecular biology lab (the Wet Lab)</li>
+              <li>A computational biology lab (Dry Lab)</li>
+              <li>A molecular biology lab (Wet Lab)</li>
             </ul>
           </div>
         </section>
 
         <section className="lab-facility-card" aria-label="Dry Lab">
           <div className="lab-facility-description">
-            <h3><strong>The Dry Lab</strong></h3>
+            <h3><strong>Dry Lab</strong></h3>
             <ul>
               <li>Features a high-performance computing setup, including GPU and CPU clusters, large disk arrays, and filer servers</li>
             </ul>
@@ -160,7 +161,7 @@ const Home: FC = () => {
         <section className="lab-facility-card" aria-label="Wet Lab">
         {/* Wet Lab Description */}
         <div className="lab-facility-description">
-          <h3><strong>The Wet Lab</strong></h3>
+          <h3><strong>Wet Lab</strong></h3>
           <ul>
             <li>Equipped for molecular biology research and animal study, including high-throughput sequencers</li>
           </ul>
@@ -217,7 +218,7 @@ const Home: FC = () => {
           boxSizing: 'border-box'
         }}>
           <h2 className="funding-title" style={{
-            fontSize: '1.5rem',
+            fontSize: '20px',
             fontWeight: 600,
             margin: '0 0 12px 0',
             color: '#334155',

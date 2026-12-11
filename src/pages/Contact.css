@@ -26,6 +26,18 @@
   text-decoration: underline;
 }
 
+.contact-content .contact-map {
+  color: #000000;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.contact-content .contact-map:hover,
+.contact-content .contact-map:focus-visible {
+  color: #f25f7a;
+  text-decoration: none;
+}
+
 
 
 
