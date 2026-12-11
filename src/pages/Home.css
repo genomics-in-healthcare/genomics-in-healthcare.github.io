@@ -56,18 +56,125 @@
 
 
 /* Hero section base styles */
-.hero-section {
+.layout.home > main.md-main-content {
+  max-width: none;
+  padding: 0;
+}
+
+.home-intro {
+  margin-top: 64px;
+  height: calc(100svh - 64px);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 64px;
+}
+
+.home-experience {
+  display: flow-root;
+}
+
+.home-intro .hero-section {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
-  color: white;
+  min-height: 0;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+  position: relative;
+  overflow-y: auto;
+}
+
+.home-intro__text {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 32px;
+  margin: auto;
+  text-align: center;
+}
+
+.home-intro__reveal {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0;
+  background-color: #ffffff;
+}
+
+.home-intro__arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 56px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #334155;
+  font-size: 30px;
+  cursor: pointer;
+  transition: color 150ms ease, transform 150ms ease;
+}
+
+.home-intro__arrow:hover {
+  color: var(--site-link-red);
+  transform: translateY(3px);
+}
+
+.home-intro__chevrons {
+  display: block;
   position: relative;
-  overflow: visible;
+  width: 56px;
+  height: 52px;
+}
+
+.home-intro__chevrons > span {
+  position: absolute;
+  left: 0;
+  width: 56px;
+  height: 26px;
+  clip-path: polygon(0 0, 25% 0, 50% 50%, 75% 0, 100% 0, 50% 100%);
+}
+
+.home-intro__chevrons > span:nth-child(1) {
+  top: 0;
+  background-color: #a8d2f0;
+}
+
+.home-intro__chevrons > span:nth-child(2) {
+  top: 13px;
+  background-color: #8fcbe9;
+}
+
+.home-intro__chevrons > span:nth-child(3) {
+  top: 26px;
+  background-color: #83d7e3;
+}
+
+.home-intro__arrow:focus-visible {
+  outline: 2px solid var(--site-link-red);
+  outline-offset: 2px;
+}
+
+.home-details:focus {
+  outline: none;
+}
+
+.layout.home:has(.home-experience[data-expanded="false"]) > footer {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-intro__arrow {
+    transition: none;
+  }
 }
 
 /* Scoped Material Design-like hover for Latest News cards only */
@@ -207,25 +314,8 @@
     font-size: 1.1rem;
   }
 
-  .hero-section {
-    width: 100vw !important;
-    max-width: 100vw !important;
-    margin-left: calc(-50vw + 50%) !important;
-    margin-right: calc(-50vw + 50%) !important;
-    margin-top: 56px !important;
-    background-size: cover !important;
-    background-position: center !important;
-    height: auto !important;
-    min-height: 280px !important;
-    max-height: none !important;
-    padding: 32px 0 !important;
-    overflow: visible !important;
-  }
-  
-  .hero-section > div {
-    max-width: 100% !important;
-    padding: 0 20px !important;
-    min-height: 0 !important;
+  .home-intro__text {
+    padding: 0 20px;
   }
   
   .hero-section h1 {
@@ -277,25 +367,8 @@
 }
 
 @media (max-width: 480px) {
-  .hero-section {
-    width: 100vw !important;
-    max-width: 100vw !important;
-    margin-left: calc(-50vw + 50%) !important;
-    margin-right: calc(-50vw + 50%) !important;
-    margin-top: 56px !important;
-    background-size: cover !important;
-    background-position: center !important;
-    height: auto !important;
-    min-height: 260px !important;
-    max-height: none !important;
-    padding: 28px 0 !important;
-    overflow: visible !important;
-  }
-  
-  .hero-section > div {
-    max-width: 100% !important;
-    padding: 0 16px !important;
-    min-height: 0 !important;
+  .home-intro__text {
+    padding: 0 16px;
   }
   
   .hero-section h1 {
@@ -336,13 +409,8 @@
 }
 
 @media (max-width: 360px) {
-  .hero-section {
-    min-height: 240px !important;
-    padding: 24px 0 !important;
-  }
-  
-  .hero-section > div {
-    padding: 0 12px !important;
+  .home-intro__text {
+    padding: 0 12px;
   }
   
   .hero-section h1 {

@@ -1,8 +1,25 @@
+import { useEffect, useRef, useState } from 'react'
 import { siteConfig } from '../data/navigation'
 import './Home.css'
 
 const Home: FC = () => {
+  const [expanded, setExpanded] = useState(false)
+  const detailsRef = useRef<HTMLDivElement>(null)
   const heroBackground = siteConfig.static('img/logo/homepage_background.png')
+
+  const scrollToDetails = () => {
+    const details = detailsRef.current
+    if (!details) return
+    details.focus({ preventScroll: true })
+    window.scrollTo({
+      top: details.getBoundingClientRect().top + window.scrollY - 80,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    })
+  }
+
+  useEffect(() => {
+    if (expanded) scrollToDetails()
+  }, [expanded])
   
   const fundingLogos = [
     { src: siteConfig.static('img/logo/hksar.png'), alt: 'Hong Kong SAR' },
@@ -12,49 +29,16 @@ const Home: FC = () => {
   ]
 
   return (
-    <>
+    <div className="home-experience" data-expanded={expanded}>
+      <div className="home-intro">
       {/* Hero Section */}
       <section 
         className="hero-section" 
         style={{
-          background: `linear-gradient(135deg, rgba(30, 64, 175, 0.1) 0%, rgba(30, 64, 175, 0.05) 100%), url('${heroBackground}')`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundRepeat: 'no-repeat',
-          backgroundAttachment: 'scroll',
-          color: 'white',
-          height: '35vh',
-          minHeight: '240px',
-          maxHeight: '400px',
-          width: '100vw',
-          maxWidth: '100vw',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          margin: 0,
-          padding: '32px 0',
-          position: 'relative',
-          marginTop: '60px',
-          marginLeft: 'calc(-50vw + 50%)',
-          marginRight: 'calc(-50vw + 50%)',
-          boxShadow: 'inset 0 0 100px rgba(0, 0, 0, 0.1)',
-          overflow: 'visible'
+          backgroundImage: `linear-gradient(135deg, rgba(30, 64, 175, 0.1) 0%, rgba(30, 64, 175, 0.05) 100%), url('${heroBackground}')`
         }}
       >
-        <div style={{
-          textAlign: 'center',
-          width: '100%',
-          maxWidth: '1200px',
-          padding: '0 clamp(16px, 2.5vw, 32px)',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'center',
-          alignItems: 'center',
-          margin: '0 auto',
-          wordWrap: 'break-word',
-          overflowWrap: 'break-word',
-          boxSizing: 'border-box'
-        }}>
+        <div className="home-intro__text">
           <h1 style={{
             fontSize: '1.5rem',
             fontWeight: 400,
@@ -75,6 +59,26 @@ const Home: FC = () => {
           </h1>
         </div>
       </section>
+      <div className="home-intro__reveal">
+        <button
+          type="button"
+          className="home-intro__arrow"
+          aria-label="Explore the laboratory"
+          aria-expanded={expanded}
+          aria-controls="home-details"
+          title="Explore the laboratory"
+          onClick={() => expanded ? scrollToDetails() : setExpanded(true)}
+        >
+          <span className="home-intro__chevrons" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+      </div>
+
+      <div id="home-details" className="home-details" ref={detailsRef} hidden={!expanded} tabIndex={-1}>
 
       {/* Main Content */}
       <div className="md-main-content" style={{ marginTop: 0, position: 'relative', zIndex: 2, paddingTop: 0 }}>
@@ -247,7 +251,8 @@ const Home: FC = () => {
           </div>
         </div>
       </section>
-    </>
+      </div>
+    </div>
   )
 }
 
