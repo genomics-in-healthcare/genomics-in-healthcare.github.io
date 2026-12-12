@@ -5,7 +5,7 @@ import './Home.css'
 const Home: FC = () => {
   const [expanded, setExpanded] = useState(false)
   const detailsRef = useRef<HTMLDivElement>(null)
-  const heroBackground = siteConfig.static('img/logo/homepage_background.png')
+  const heroBackground = siteConfig.static('img/logo/homepage_background_ivory.png')
 
   const scrollToDetails = () => {
     const details = detailsRef.current
@@ -35,7 +35,7 @@ const Home: FC = () => {
       <section 
         className="hero-section" 
         style={{
-          backgroundImage: `linear-gradient(135deg, rgba(30, 64, 175, 0.1) 0%, rgba(30, 64, 175, 0.05) 100%), url('${heroBackground}')`
+          backgroundImage: `url('${heroBackground}')`
         }}
       >
         <div className="home-intro__text">
@@ -82,8 +82,6 @@ const Home: FC = () => {
           onClick={() => expanded ? scrollToDetails() : setExpanded(true)}
         >
           <span className="home-intro__chevrons" aria-hidden="true">
-            <span></span>
-            <span></span>
             <span></span>
           </span>
         </button>
@@ -147,7 +145,7 @@ const Home: FC = () => {
         {/* Dry Lab Images */}
         <div className="lab-images lab-facility-images--dry">
           <img 
-            src={siteConfig.static('img/data_center.jpg')} 
+            src={siteConfig.static('img/home_server.jpg')}
             alt="Data Center - CPU and GPU clusters" 
             style={{
               width: '100%',
@@ -157,7 +155,7 @@ const Home: FC = () => {
             }}
           />
           <img 
-            src={siteConfig.static('img/office_workspace.jpg')} 
+            src={siteConfig.static('img/home_office.jpg')}
             alt="Office Workspace - Computational Biology Lab" 
             style={{
               width: '100%',
@@ -181,7 +179,7 @@ const Home: FC = () => {
         {/* Wet Lab Images */}
         <div className="lab-images lab-facility-images--wet">
           <img 
-            src={siteConfig.static('img/wet_lab1.jpg')} 
+            src={siteConfig.static('img/home_wet_lab.jpg')}
             alt="Wet Lab - Molecular Biology Research Facility 1" 
             style={{
               width: '100%',
@@ -191,7 +189,7 @@ const Home: FC = () => {
             }}
           />
           <img 
-            src={siteConfig.static('img/wet_lab2.jpg')} 
+            src={siteConfig.static('img/home_wet_sequence.jpg')}
             alt="Wet Lab - Molecular Biology Research Facility 2" 
             style={{
               width: '100%',
@@ -201,7 +199,7 @@ const Home: FC = () => {
             }}
           />
           <img 
-            src={siteConfig.static('img/wet_lab3.jpg')} 
+            src={siteConfig.static('img/home_wet_equipment.jpg')}
             alt="Wet Lab - Molecular Biology Research Facility 3" 
             style={{
               width: '100%',
