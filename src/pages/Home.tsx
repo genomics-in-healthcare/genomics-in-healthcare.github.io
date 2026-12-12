@@ -39,6 +39,17 @@ const Home: FC = () => {
         }}
       >
         <div className="home-intro__text">
+          <div className="home-intro__brand">
+            <img
+              className="home-intro__logo"
+              src={siteConfig.static('img/logo/logo.png')}
+              alt="JC STEM Lab"
+            />
+            <div className="home-intro__brand-copy">
+              <div className="home-intro__brand-label">Hong Kong JC STEM Lab</div>
+              <div className="home-intro__brand-name">Genomics and AI in Healthcare</div>
+            </div>
+          </div>
           <h1 style={{
             fontSize: '23px',
             fontWeight: 400,
