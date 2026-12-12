@@ -83,6 +83,10 @@ a:hover {
   text-decoration: none;
 }
 
+.join-container .join-email {
+  color: var(--site-link-red);
+}
+
 /* Responsive */
 @media (min-width: 576px) {
   .card-grid {

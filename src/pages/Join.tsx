@@ -64,7 +64,7 @@ const Join: FC = () => {
         </h2>
 
         <div className="contact-box">
-          Prospective applicants may send inquiry to: <strong>genomics@polyu.edu.hk</strong>
+          Prospective applicants may send inquiry to: <a className="join-email" href="mailto:genomics@polyu.edu.hk"><strong>genomics@polyu.edu.hk</strong></a>
         </div>
       </div>
   )
