@@ -1,25 +1,70 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { siteConfig } from '../data/navigation'
 import './Home.css'
 
 const Home: FC = () => {
   const [expanded, setExpanded] = useState(false)
+  const [revealing, setRevealing] = useState(false)
+  const introRef = useRef<HTMLDivElement>(null)
   const detailsRef = useRef<HTMLDivElement>(null)
   const heroBackground = siteConfig.static('img/logo/homepage_background_ivory.png')
 
-  const scrollToDetails = () => {
+  const scrollToDetails = (animate = true) => {
     const details = detailsRef.current
     if (!details) return
     details.focus({ preventScroll: true })
     window.scrollTo({
       top: details.getBoundingClientRect().top + window.scrollY - 80,
-      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+      behavior: !animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
     })
   }
 
-  useEffect(() => {
-    if (expanded) scrollToDetails()
+  useLayoutEffect(() => {
+    if (expanded) scrollToDetails(false)
   }, [expanded])
+
+  const revealDetails = useCallback(() => {
+    if (expanded || revealing) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setExpanded(true)
+    } else {
+      setRevealing(true)
+    }
+  }, [expanded, revealing])
+
+  useEffect(() => {
+    if (!revealing) return
+    const timer = window.setTimeout(() => {
+      setExpanded(true)
+      setRevealing(false)
+    }, 650)
+    return () => window.clearTimeout(timer)
+  }, [revealing])
+
+  useEffect(() => {
+    const intro = introRef.current
+    if (!intro || expanded) return
+    let downwardDistance = 0
+    const handleWheel = (event: WheelEvent) => {
+      if (event.ctrlKey) return
+      if (revealing) {
+        event.preventDefault()
+        return
+      }
+      if (event.deltaY <= 0 || Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
+        downwardDistance = 0
+        return
+      }
+      // Let short screens scroll through the mission before revealing the next section.
+      const hero = intro.querySelector<HTMLElement>('.hero-section')
+      if (hero && hero.scrollTop + hero.clientHeight < hero.scrollHeight - 2) return
+      event.preventDefault()
+      downwardDistance += event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? intro.clientHeight : 1)
+      if (downwardDistance >= 40) revealDetails()
+    }
+    intro.addEventListener('wheel', handleWheel, { passive: false })
+    return () => intro.removeEventListener('wheel', handleWheel)
+  }, [expanded, revealing, revealDetails])
   
   const fundingLogos = [
     { src: siteConfig.static('img/logo/hksar.png'), alt: 'Hong Kong SAR' },
@@ -30,7 +75,7 @@ const Home: FC = () => {
 
   return (
     <div className="home-experience" data-expanded={expanded}>
-      <div className="home-intro">
+      <div className={`home-intro${revealing ? ' home-intro--revealing' : ''}`} ref={introRef} style={{ backgroundImage: `url('${heroBackground}')` }}>
       {/* Hero Section */}
       <section 
         className="hero-section" 
@@ -79,7 +124,7 @@ const Home: FC = () => {
           aria-expanded={expanded}
           aria-controls="home-details"
           title="Explore the laboratory"
-          onClick={() => expanded ? scrollToDetails() : setExpanded(true)}
+          onClick={() => expanded ? scrollToDetails() : revealDetails()}
         >
           <span className="home-intro__chevrons" aria-hidden="true">
             <span></span>

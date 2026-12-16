@@ -49,6 +49,7 @@
   font-weight: 700;
 }
 
+.news-item__content a[href="https://assets-eu.researchsquare.com/files/rs-10317962/v1/7b5d0125-6c21-4827-b577-96b14b3ea6ef.pdf?c=1785912612"],
 .news-item__content a[href="https://www.mdpi.com/1422-0067/27/24/11161"],
 .news-item__content a[href="https://proceedings.mlr.press/v202/he23c.html"],
 .news-item__content a[href="https://ieeexplore.ieee.org/abstract/document/9511798/"],
@@ -92,6 +93,8 @@
   color: var(--news-paper-title-pink);
 }
 
+.news-item__content a[href="https://assets-eu.researchsquare.com/files/rs-10317962/v1/7b5d0125-6c21-4827-b577-96b14b3ea6ef.pdf?c=1785912612"]:hover,
+.news-item__content a[href="https://assets-eu.researchsquare.com/files/rs-10317962/v1/7b5d0125-6c21-4827-b577-96b14b3ea6ef.pdf?c=1785912612"]:focus-visible,
 .news-item__content a[href="https://www.mdpi.com/1422-0067/27/24/11161"]:hover,
 .news-item__content a[href="https://proceedings.mlr.press/v202/he23c.html"]:hover,
 .news-item__content a[href="https://ieeexplore.ieee.org/abstract/document/9511798/"]:hover,

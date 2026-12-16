@@ -70,10 +70,22 @@
   margin-top: 0;
   height: 100svh;
   position: relative;
+  background-size: cover;
+  background-position: center;
 }
 
 .home-experience {
   display: flow-root;
+}
+
+.home-intro--revealing {
+  pointer-events: none;
+  animation: home-intro-retract 650ms cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+@keyframes home-intro-retract {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(0.84); opacity: 0; }
 }
 
 .home-intro .hero-section {
@@ -144,13 +156,22 @@
 
 @media (max-width: 480px) {
   .home-intro__brand {
-    gap: 12px;
+    flex-direction: column;
+    gap: 8px;
     margin-bottom: 24px;
   }
 
+  .home-intro__brand-copy {
+    text-align: center;
+  }
+
+  .home-intro__brand-label {
+    font-size: 13px;
+  }
+
   .home-intro__logo {
-    width: 64px;
-    height: 64px;
+    width: 72px;
+    height: 72px;
   }
 
   .home-intro__brand-name {
@@ -174,8 +195,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 72px;
-  height: 56px;
+  width: 84px;
+  height: 64px;
   border: 0;
   border-radius: 50%;
   background: transparent;
@@ -188,33 +209,33 @@
 .home-intro__chevrons {
   display: block;
   position: relative;
-  width: 56px;
-  height: 26px;
+  width: 64px;
+  height: 30px;
   animation: home-arrow-float 1.8s ease-in-out infinite;
 }
 
 .home-intro__arrow:hover .home-intro__chevrons,
 .home-intro__arrow:focus-visible .home-intro__chevrons {
   animation: none;
-  transform: translateY(-6px);
+  transform: translateY(-12px);
 }
 
 @keyframes home-arrow-float {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
+  50% { transform: translateY(-12px); }
 }
 
 .home-intro__chevrons > span {
   position: absolute;
   left: 0;
-  width: 56px;
-  height: 26px;
+  width: 64px;
+  height: 30px;
   clip-path: polygon(0 0, 25% 0, 50% 50%, 75% 0, 100% 0, 50% 100%);
 }
 
 .home-intro__chevrons > span:nth-child(1) {
   top: 0;
-  background-color: rgba(201, 227, 245, 0.6);
+  background-color: rgba(174, 211, 237, 0.8);
 }
 
 .home-intro__arrow:focus-visible {
@@ -231,6 +252,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .home-intro--revealing {
+    animation: none;
+  }
+
   .home-intro__chevrons {
     animation: none;
   }
@@ -374,27 +399,39 @@
 }
 
 @media (max-width: 768px) {
+  .home-intro .hero-section {
+    height: calc(100% - 88px - env(safe-area-inset-bottom));
+    padding: 28px 0 24px;
+    background-image: none !important;
+    box-shadow: none;
+    scroll-padding-bottom: 24px;
+  }
+
+  .home-intro__reveal {
+    bottom: max(8px, env(safe-area-inset-bottom));
+  }
+
   .lab-summary-list {
     font-size: 20px;
   }
 
   .home-intro__text {
-    padding: 0 20px;
+    padding: 0 24px;
   }
   
   .hero-section h1 {
-    font-size: 23px !important;
-    text-align: justify !important;
+    font-size: 17px !important;
+    text-align: left !important;
     margin: 0 !important;
     width: 100% !important;
     display: block !important;
     line-height: 1.75 !important;
     font-family: var(--site-font) !important;
     font-weight: 400 !important;
-    letter-spacing: 0.01em !important;
+    letter-spacing: 0 !important;
     word-wrap: break-word !important;
     overflow-wrap: break-word !important;
-    hyphens: auto !important;
+    hyphens: none !important;
     padding: 0 !important;
   }
   
@@ -432,22 +469,22 @@
 
 @media (max-width: 480px) {
   .home-intro__text {
-    padding: 0 16px;
+    padding: 0 24px;
   }
   
   .hero-section h1 {
-    font-size: 23px !important;
-    text-align: justify !important;
+    font-size: 17px !important;
+    text-align: left !important;
     margin: 0 !important;
     width: 100% !important;
     display: block !important;
     line-height: 1.75 !important;
     font-family: var(--site-font) !important;
     font-weight: 400 !important;
-    letter-spacing: 0.01em !important;
+    letter-spacing: 0 !important;
     word-wrap: break-word !important;
     overflow-wrap: break-word !important;
-    hyphens: auto !important;
+    hyphens: none !important;
     padding: 0 !important;
   }
   
@@ -474,11 +511,11 @@
 
 @media (max-width: 360px) {
   .home-intro__text {
-    padding: 0 12px;
+    padding: 0 20px;
   }
   
   .hero-section h1 {
-    font-size: 23px !important;
+    font-size: 17px !important;
     line-height: 1.75 !important;
   }
   
