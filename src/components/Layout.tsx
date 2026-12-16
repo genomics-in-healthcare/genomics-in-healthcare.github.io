@@ -1,5 +1,5 @@
 import { useLocation } from 'react-router-dom'
-import { useEffect, FC, ReactNode } from 'react'
+import { useEffect, useLayoutEffect, FC, ReactNode } from 'react'
 import Header from './Header'
 import Footer from './Footer'
 import './Layout.css'
@@ -11,6 +11,12 @@ interface LayoutProps {
 const Layout: FC<LayoutProps> = ({ children }) => {
   const location = useLocation()
   const isHome = location.pathname === '/' || location.pathname === '/genomics-in-healthcare.github.io/'
+
+  useLayoutEffect(() => {
+    if (!location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+    }
+  }, [location.pathname, location.hash])
 
   useEffect(() => {
     // Add body class for home page styling
