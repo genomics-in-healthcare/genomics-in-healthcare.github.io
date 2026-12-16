@@ -8,7 +8,7 @@ const Join: FC = () => {
         </p>
 
         <h2 className="section-header">
-          <strong>Opportunities</strong>
+          <strong>Positions available</strong>
         </h2>
 
         <div className="card-grid">

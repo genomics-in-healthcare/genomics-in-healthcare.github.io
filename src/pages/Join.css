@@ -6,8 +6,8 @@
   padding: 56px 16px 0 16px;
 }
 
-.section-header {
-  font-size: 15px !important;
+.join-container .section-header {
+  font-size: 17px !important;
   margin-top: 16px;
   margin-bottom: 10px;
   font-family: var(--site-font);
